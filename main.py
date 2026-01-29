@@ -16,9 +16,15 @@ def main():
         # Import PyQt6
         from PyQt6.QtWidgets import QApplication
         
+        # Enable console output flushing
+        import sys
+        sys.stdout.reconfigure(line_buffering=True)
+        
         print("🚀 Starting Grocery Price Tracker v2.0")
         print("📊 Database: PostgreSQL (grocery_price_tracker)")
         print("🖥️  GUI: PyQt6")
+        print("=" * 50)
+        print("📝 Console logging enabled - you will see search progress below:")
         print("=" * 50)
         
         # Create QApplication
@@ -36,6 +42,8 @@ def main():
         print("🛒 Grocery Price Tracker is running...")
         print("💡 Use the search bar to find grocery items")
         print("🛒 Click 'Basic Necessities' for essential items")
+        print("📝 Search progress will appear below:")
+        print("=" * 50)
         
         # Run the application
         return app.exec()
