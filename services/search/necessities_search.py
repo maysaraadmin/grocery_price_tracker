@@ -6,8 +6,17 @@ import json
 import asyncio
 from typing import Dict, Any, List
 
-from ...core.interfaces import SearchResult
-from .async_search import AsyncSearchService
+try:
+    from core.interfaces import SearchResult
+except ImportError:
+    # Fallback for when running standalone
+    SearchResult = None
+
+try:
+    from .async_search import AsyncSearchService
+except ImportError:
+    # Fallback for when running standalone
+    AsyncSearchService = None
 
 class NecessitiesSearchService:
     """Service for searching basic necessities."""

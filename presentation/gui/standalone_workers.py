@@ -14,19 +14,56 @@ from bs4 import BeautifulSoup
 from datetime import datetime
 import json
 
+# Import configuration and utilities
+try:
+    from config.settings import scraping_config
+    from utils.context_managers import (
+        managed_session, 
+        rate_limited_request, 
+        handle_scraping_errors
+    )
+    from core.exceptions import ScrapingError, RateLimitError
+except ImportError:
+    # Fallback for when running standalone
+    scraping_config = None
+    managed_session = None
+    rate_limited_request = None
+    handle_scraping_errors = None
+    ScrapingError = Exception
+    RateLimitError = Exception
+
 # Standalone Numbeo Search Service
 class StandaloneNumbeoService:
     """Standalone Numbeo search service."""
     
     def __init__(self):
-        self.dubai_url = "https://www.numbeo.com/food-prices/in/Dubai"
-        self.uae_url = "https://www.numbeo.com/food-prices/country_result.jsp?country=United+Arab+Emirates"
+        # Use configuration if available, otherwise fallback to defaults
+        if scraping_config:
+            self.dubai_url = scraping_config.numbeo_dubai_url
+            self.uae_url = scraping_config.numbeo_uae_url
+            self.rate_limit_delay = scraping_config.rate_limit_delay
+            self.rate_limit_retry_delay = scraping_config.rate_limit_retry_delay
+            self.request_timeout = scraping_config.request_timeout
+            self.user_agent = scraping_config.user_agent
+            self.accept_language = scraping_config.accept_language
+            self.accept_encoding = scraping_config.accept_encoding
+        else:
+            # Fallback defaults
+            self.dubai_url = "https://www.numbeo.com/food-prices/in/Dubai"
+            self.uae_url = "https://www.numbeo.com/food-prices/country_result.jsp?country=United+Arab+Emirates"
+            self.rate_limit_delay = 2.0
+            self.rate_limit_retry_delay = 5.0
+            self.request_timeout = 15
+            self.user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
+            self.accept_language = "en-US,en;q=0.9"
+            self.accept_encoding = "gzip, deflate"
+        
         self.session = requests.Session()
         self.session.headers.update({
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36',
+            'User-Agent': self.user_agent,
             'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8',
-            'Accept-Language': 'en-US,en;q=0.9',
-            'Accept-Encoding': 'gzip, deflate',
+            'Accept-Language': self.accept_language,
+            'Accept-Encoding': self.accept_encoding,
             'Connection': 'keep-alive',
             'Upgrade-Insecure-Requests': '1'
         })
@@ -86,8 +123,24 @@ class StandaloneNumbeoService:
         try:
             print(f"[UAE-NUMBEO] Fetching {location} food prices from Numbeo...")
             
-            response = self.session.get(url, timeout=15)
-            response.raise_for_status()
+            # Use context managers if available, otherwise fallback
+            if rate_limited_request and handle_scraping_errors:
+                with rate_limited_request(self.rate_limit_delay):
+                    with handle_scraping_errors(url, f"Numbeo {location}"):
+                        response = self.session.get(url, timeout=self.request_timeout)
+                        response.raise_for_status()
+            else:
+                # Fallback implementation
+                time.sleep(random.uniform(1.0, self.rate_limit_delay))
+                response = self.session.get(url, timeout=self.request_timeout)
+                
+                # Handle rate limiting
+                if response.status_code == 429:
+                    print(f"[UAE-NUMBEO] Rate limited, waiting longer...")
+                    time.sleep(self.rate_limit_retry_delay)
+                    response = self.session.get(url, timeout=self.request_timeout)
+                
+                response.raise_for_status()
             
             soup = BeautifulSoup(response.content, 'html.parser')
             
@@ -291,13 +344,25 @@ class StandaloneNumbeoService:
         """Get statistics for Dubai, UAE, or both."""
         if location == 'dubai':
             prices = self.get_dubai_prices()
-            return self._calculate_stats(prices, 'Dubai')
+            stats = self._calculate_stats(prices, 'Dubai')
+            # Ensure backward compatibility
+            if stats:
+                stats['total_items'] = stats.get('total_items', len(prices))
+            return stats
         elif location == 'uae':
             prices = self.get_uae_prices()
-            return self._calculate_stats(prices, 'UAE')
+            stats = self._calculate_stats(prices, 'UAE')
+            # Ensure backward compatibility
+            if stats:
+                stats['total_items'] = stats.get('total_items', len(prices))
+            return stats
         elif location == 'both':
             combined = self.get_combined_prices()
-            return self._calculate_combined_stats(combined)
+            stats = self._calculate_combined_stats(combined)
+            # Ensure backward compatibility
+            if stats:
+                stats['total_items'] = stats.get('comparison_available', len(combined))
+            return stats
         else:
             return self.get_price_statistics('both')
     
@@ -330,7 +395,8 @@ class StandaloneNumbeoService:
             'uae_items': len(uae_prices),
             'currency': 'AED',
             'source': 'Numbeo UAE Comparison',
-            'updated': datetime.now().isoformat()
+            'updated': datetime.now().isoformat(),
+            'total_items': len(combined)  # Add total_items for backward compatibility
         }
         
         # Add Dubai stats
@@ -339,6 +405,10 @@ class StandaloneNumbeoService:
             stats['dubai_average'] = sum(dubai_values) / len(dubai_values)
             stats['dubai_min'] = min(dubai_values)
             stats['dubai_max'] = max(dubai_values)
+            # Add backward compatibility fields
+            stats['average_price'] = stats['dubai_average']
+            stats['min_price'] = stats['dubai_min']
+            stats['max_price'] = stats['dubai_max']
         
         # Add UAE stats
         if uae_prices:
@@ -360,6 +430,57 @@ class StandaloneNumbeoService:
                 stats['min_price_difference'] = min(price_differences)
         
         return stats
+    
+    def get_all_necessities_prices(self, necessities_config):
+        """Get prices for all basic necessities."""
+        print("[NUMBEO] Fetching prices for all basic necessities...")
+        
+        prices = self.get_dubai_prices()
+        results = {}
+        
+        # Flatten all items from config
+        all_items = []
+        for category_name, items in necessities_config.items():
+            for item in items:
+                all_items.append({
+                    'id': item['id'],
+                    'name': item['name'],
+                    'unit': item['unit'],
+                    'category': item['category'],
+                    'keywords': item['keywords'],
+                    'category_name': category_name
+                })
+        
+        for item in all_items:
+            item_price = self.search_item_price(item['name'])
+            
+            if item_price:
+                results[item['id']] = {
+                    'name': item['name'],
+                    'unit': item['unit'],
+                    'category': item['category'],
+                    'category_name': item['category_name'],
+                    'results': [item_price],
+                    'success': True,
+                    'price': item_price['price'],
+                    'store': item_price['store'],
+                    'source': item_price['source']
+                }
+            else:
+                results[item['id']] = {
+                    'name': item['name'],
+                    'unit': item['unit'],
+                    'category': item['category'],
+                    'category_name': item['category_name'],
+                    'results': [],
+                    'success': False,
+                    'error': 'No matching item found in Numbeo data'
+                }
+        
+        successful_items = len([r for r in results.values() if r.get('success', False)])
+        print(f"[NUMBEO] Successfully matched {successful_items}/{len(all_items)} items")
+        
+        return results
     
     def _clean_price(self, price_text):
         """Clean and convert price text to float."""

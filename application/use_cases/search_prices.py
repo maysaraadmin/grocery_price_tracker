@@ -6,9 +6,17 @@ from typing import List, Dict, Any, Optional
 from dataclasses import dataclass
 import asyncio
 
-from ...core.interfaces import SearchServiceInterface, SearchResult
-from ...core.exceptions import SearchError, ValidationError
-from ...domain.entities.product import Product
+try:
+    from core.interfaces import SearchServiceInterface, SearchResult
+    from core.exceptions import SearchError, ValidationError
+    from domain.entities.product import Product
+except ImportError:
+    # Fallback for when running standalone
+    SearchServiceInterface = None
+    SearchResult = None
+    SearchError = None
+    ValidationError = None
+    Product = None
 
 @dataclass
 class SearchPricesRequest:

@@ -18,6 +18,15 @@ try:
     from application.use_cases import SearchPricesUseCase
     from services.search import AsyncSearchService
     from services.search.necessities_search import NecessitiesSearchService
+except ImportError as e:
+    print(f"[IMPORT] Core services import failed: {e}")
+    # Fallback for direct execution
+    ConfigManager = None
+    SearchPricesUseCase = None
+    AsyncSearchService = None
+    NecessitiesSearchService = None
+
+try:
     from presentation.gui.standalone_workers import (
         StandaloneNumbeoSearchWorker as NumbeoSearchWorker,
         StandaloneNumbeoNecessitiesWorker as NumbeoNecessitiesWorker,
@@ -27,12 +36,10 @@ try:
         StandaloneUAEComparisonWorker as UAEComparisonWorker,
         StandaloneUAEStatisticsWorker as UAEStatisticsWorker
     )
-except ImportError:
+    print("[IMPORT] Standalone workers imported successfully")
+except ImportError as e:
+    print(f"[IMPORT] Standalone workers import failed: {e}")
     # Fallback for direct execution
-    ConfigManager = None
-    SearchPricesUseCase = None
-    AsyncSearchService = None
-    NecessitiesSearchService = None
     NumbeoSearchWorker = None
     NumbeoNecessitiesWorker = None
     NumbeoStatisticsWorker = None
@@ -608,30 +615,35 @@ class MainWindow(QMainWindow):
     """Main application window."""
     
     def __init__(self):
-        super().__init__()
-        
-        # Initialize workers
-        self.search_worker = None
-        self.necessities_worker = None
-        self.selenium_search_worker = None
-        self.selenium_necessities_worker = None
-        self.numbeo_search_worker = None
-        self.numbeo_necessities_worker = None
-        self.numbeo_statistics_worker = None
-        
-        # Check worker availability
-        self.workers_available = {
-            'selenium': SeleniumSearchWorker is not None,
-            'numbeo': NumbeoSearchWorker is not None,
-            'uae_comparison': UAEComparisonWorker is not None,
-            'async': AsyncSearchService is not None
-        }
-        
-        print(f"[WORKERS] Available workers: {self.workers_available}")
-        
-        self.setup_ui()
-        self.setup_menu_bar()
-        self.setup_status_bar()
+        try:
+            super().__init__()
+            
+            # Initialize workers
+            self.search_worker = None
+            self.necessities_worker = None
+            self.selenium_search_worker = None
+            self.selenium_necessities_worker = None
+            self.numbeo_search_worker = None
+            self.numbeo_necessities_worker = None
+            self.numbeo_statistics_worker = None
+            
+            # Check worker availability
+            self.workers_available = {
+                'selenium': SeleniumSearchWorker is not None,
+                'numbeo': NumbeoSearchWorker is not None,
+                'uae_comparison': UAEComparisonWorker is not None,
+                'async': AsyncSearchService is not None
+            }
+            
+            print(f"[WORKERS] Available workers: {self.workers_available}")
+            
+            self.setup_ui()
+            self.setup_menu_bar()
+            self.setup_status_bar()
+            
+        except Exception as e:
+            print(f"[MAIN-WINDOW] Error initializing MainWindow: {e}")
+            raise
         
     def setup_ui(self):
         """Setup the user interface."""
@@ -1139,28 +1151,29 @@ class MainWindow(QMainWindow):
     
     def on_numbeo_statistics_completed(self, statistics):
         """Handle Numbeo statistics completion."""
-        if statistics:
-            text = "📈 Dubai Food Price Statistics (Numbeo)\n"
-            text += "=" * 50 + "\n"
+        if statistics and statistics.get('total_items', 0) > 0:
+            text = "� Dubai Food Price Statistics (Numbeo)\n"
+            text += "=" * 60 + "\n"
             text += f"📊 Total Items: {statistics['total_items']}\n"
-            text += f"💰 Average Price: {statistics['currency']} {statistics['average_price']:.2f}\n"
-            text += f"📉 Min Price: {statistics['currency']} {statistics['min_price']:.2f}\n"
-            text += f"📈 Max Price: {statistics['currency']} {statistics['max_price']:.2f}\n"
-            text += f"🕒 Last Updated: {statistics.get('updated', 'Unknown')}\n\n"
+            text += f"💰 Average Price: {statistics.get('currency', 'AED')} {statistics.get('average_price', 0):.2f}\n"
+            text += f"📉 Min Price: {statistics.get('currency', 'AED')} {statistics.get('min_price', 0):.2f}\n"
+            text += f"📈 Max Price: {statistics.get('currency', 'AED')} {statistics.get('max_price', 0):.2f}\n"
             
+            # Add categories if available
             if 'categories' in statistics:
-                text += "📋 Categories:\n"
+                text += f"\n� Categories:\n"
                 for category, count in statistics['categories'].items():
-                    text += f"  {category.title()}: {count} items\n"
+                    text += f"   {category.title()}: {count} items\n"
             
-            text += f"\n📊 Data provided by Numbeo - Crowd-sourced cost of living data"
+            text += f"\n🕒 Last Updated: {statistics.get('updated', 'Unknown')}\n"
+            text += f"📊 Data provided by Numbeo - Crowd-sourced data"
             text += f"\n🌐 Source: {statistics.get('source', 'Numbeo Dubai')}"
             
             self.results_text.setText(text)
-            self.status_bar.showMessage(f"📈 Statistics: {statistics['total_items']} items, avg {statistics['currency']} {statistics['average_price']:.2f}")
+            self.status_bar.showMessage(f"� Statistics: {statistics['total_items']} items, avg {statistics.get('currency', 'AED')} {statistics.get('average_price', 0):.2f}")
         else:
-            self.results_text.setText("📈 No statistics available")
-            self.status_bar.showMessage("📈 No statistics available")
+            self.results_text.setText("� No statistics available - Numbeo may be rate limited or temporarily unavailable")
+            self.status_bar.showMessage("� No statistics available")
     
     def on_numbeo_statistics_error(self, error_msg):
         """Handle Numbeo statistics error."""

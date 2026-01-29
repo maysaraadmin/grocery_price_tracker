@@ -7,15 +7,29 @@ import aiohttp
 from typing import List, Dict, Any, Optional
 from concurrent.futures import ThreadPoolExecutor
 
-from ...core.interfaces import SearchServiceInterface, SearchResult, DataSourceInterface
-from ...core.exceptions import SearchError
-from .base import BaseSearchService, SearchConfig
+try:
+    from core.interfaces import SearchServiceInterface, SearchResult, DataSourceInterface
+    from core.exceptions import SearchError
+    from .base import BaseSearchService, SearchConfig
+except ImportError:
+    # Fallback for when running standalone
+    SearchServiceInterface = None
+    SearchResult = None
+    DataSourceInterface = None
+    SearchError = None
+    BaseSearchService = None
+    SearchConfig = None
 
-class AsyncSearchService(BaseSearchService):
+class AsyncSearchService:
     """High-performance async search service."""
     
     def __init__(self, config: SearchConfig = None):
-        super().__init__(config)
+        if BaseSearchService is not None:
+            # Inherit from base if available
+            self.__class__.__bases__ = (BaseSearchService,)
+            BaseSearchService.__init__(self, config)
+        
+        self.config = config
         self.session = None
         
     async def __aenter__(self):

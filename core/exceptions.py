@@ -77,3 +77,19 @@ class CacheError(GroceryPriceTrackerError):
         super().__init__(message, error_code="CACHE_ERROR", **kwargs)
         self.cache_key = cache_key
         self.operation = operation
+
+class ScrapingError(GroceryPriceTrackerError):
+    """Exception raised when web scraping operations fail."""
+    
+    def __init__(self, message: str, url: str = None, status_code: int = None, source: str = None, **kwargs):
+        super().__init__(message, error_code="SCRAPING_ERROR", **kwargs)
+        self.url = url
+        self.status_code = status_code
+        self.source = source
+
+class RateLimitError(ScrapingError):
+    """Exception raised when rate limiting is triggered."""
+    
+    def __init__(self, message: str = "Rate limit exceeded", retry_after: int = None, **kwargs):
+        super().__init__(message, error_code="RATE_LIMIT_ERROR", **kwargs)
+        self.retry_after = retry_after

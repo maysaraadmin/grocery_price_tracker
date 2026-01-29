@@ -4,7 +4,12 @@ Search command for searching product prices.
 
 from dataclasses import dataclass
 from typing import List, Optional
-from ...core.interfaces import SearchResult
+
+try:
+    from core.interfaces import SearchResult
+except ImportError:
+    # Fallback for when running standalone
+    SearchResult = None
 
 @dataclass
 class SearchCommand:

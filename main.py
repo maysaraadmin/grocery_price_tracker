@@ -33,9 +33,15 @@ def main():
         app.setApplicationVersion("2.0")
         
         # Import and create main window
+        print("[MAIN] Importing main window...")
         from presentation.gui.main_window import create_main_window
+        print("[MAIN] Creating main window...")
         window = create_main_window()
         
+        if window is None:
+            raise Exception("Failed to create main window - window is None")
+        
+        print("[MAIN] Showing window...")
         # Show window
         window.show()
         print("✅ Application started successfully!")
@@ -56,6 +62,8 @@ def main():
         
     except Exception as e:
         print(f"❌ Application error: {e}")
+        import traceback
+        traceback.print_exc()
         print("\n💡 Please check:")
         print("   - PostgreSQL is running on localhost:5432")
         print("   - Database 'grocery_price_tracker' exists")
