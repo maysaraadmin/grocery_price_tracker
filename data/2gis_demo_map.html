@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_28e32a88b157c6dd42399f4228638620 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_28e32a88b157c6dd42399f4228638620" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_28e32a88b157c6dd42399f4228638620 = L.map(
+                "map_28e32a88b157c6dd42399f4228638620",
+                {
+                    center: [25.2769, 55.2962],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_b5300f0c136bb809684a54dc610849ad = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b5300f0c136bb809684a54dc610849ad.addTo(map_28e32a88b157c6dd42399f4228638620);
+        
+    
+            var marker_eed9483df9424a5c1709328352848535 = L.marker(
+                [25.2769, 55.2962],
+                {
+}
+            ).addTo(map_28e32a88b157c6dd42399f4228638620);
+        
+    
+            var icon_0ea64be4f4743a0f41dd4f047b6b34e7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3b27c499ea954bcc4201cb07f570423f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2e7ae0ec8c8f98a0ebae764d7bd59415 = $(`<div id="html_2e7ae0ec8c8f98a0ebae764d7bd59415" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; max-width: 250px;">                 <h4 style="margin: 0 0 5px 0; color: #333;">Lulu</h4>                 <p style="margin: 2px 0; font-size: 12px; color: #666;">                     <strong>Type:</strong> Grocery Store<br>                     <strong>Location:</strong> Sharjah<br>                     <strong>Address:</strong> Not available<br>                     <strong>Phone:</strong> Not available<br>                     <strong>Rating:</strong>  N/A<br>                     <strong>Hours:</strong> Not available                 </p>                                  <div style='margin: 5px 0;'></div>             </div>             </div>`)[0];
+                popup_3b27c499ea954bcc4201cb07f570423f.setContent(html_2e7ae0ec8c8f98a0ebae764d7bd59415);
+            
+        
+
+        marker_eed9483df9424a5c1709328352848535.bindPopup(popup_3b27c499ea954bcc4201cb07f570423f)
+        ;
+
+        
+    
+    
+                marker_eed9483df9424a5c1709328352848535.setIcon(icon_0ea64be4f4743a0f41dd4f047b6b34e7);
+            
+    
+            var marker_db4b1772ecb7b5e79e3eb2943d1dca31 = L.marker(
+                [25.2769, 55.2962],
+                {
+}
+            ).addTo(map_28e32a88b157c6dd42399f4228638620);
+        
+    
+            var icon_3f5d1f4eb505810d0dd99f8f9d37988e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_024671a99edc582e369b8d7f8e60c734 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fe216eba1b8c50f853465b569ff87d4a = $(`<div id="html_fe216eba1b8c50f853465b569ff87d4a" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; max-width: 250px;">                 <h4 style="margin: 0 0 5px 0; color: #333;">Nesto</h4>                 <p style="margin: 2px 0; font-size: 12px; color: #666;">                     <strong>Type:</strong> Grocery Store<br>                     <strong>Location:</strong> Sharjah<br>                     <strong>Address:</strong> Not available<br>                     <strong>Phone:</strong> Not available<br>                     <strong>Rating:</strong>  N/A<br>                     <strong>Hours:</strong> Not available                 </p>                                  <div style='margin: 5px 0;'></div>             </div>             </div>`)[0];
+                popup_024671a99edc582e369b8d7f8e60c734.setContent(html_fe216eba1b8c50f853465b569ff87d4a);
+            
+        
+
+        marker_db4b1772ecb7b5e79e3eb2943d1dca31.bindPopup(popup_024671a99edc582e369b8d7f8e60c734)
+        ;
+
+        
+    
+    
+                marker_db4b1772ecb7b5e79e3eb2943d1dca31.setIcon(icon_3f5d1f4eb505810d0dd99f8f9d37988e);
+            
+    
+            var marker_8c9e32e7a7f4068fa43ceffe34b79dd5 = L.marker(
+                [25.2769, 55.2962],
+                {
+}
+            ).addTo(map_28e32a88b157c6dd42399f4228638620);
+        
+    
+            var icon_e78b807187216a45b7cd469666247391 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_34aca23d91d8faa6f636f25c33c45c04 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_41a908a30f85f037644c92420700849f = $(`<div id="html_41a908a30f85f037644c92420700849f" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; max-width: 250px;">                 <h4 style="margin: 0 0 5px 0; color: #333;">LuLu</h4>                 <p style="margin: 2px 0; font-size: 12px; color: #666;">                     <strong>Type:</strong> Grocery Store<br>                     <strong>Location:</strong> Sharjah<br>                     <strong>Address:</strong> Not available<br>                     <strong>Phone:</strong> Not available<br>                     <strong>Rating:</strong>  N/A<br>                     <strong>Hours:</strong> Not available                 </p>                                  <div style='margin: 5px 0;'></div>             </div>             </div>`)[0];
+                popup_34aca23d91d8faa6f636f25c33c45c04.setContent(html_41a908a30f85f037644c92420700849f);
+            
+        
+
+        marker_8c9e32e7a7f4068fa43ceffe34b79dd5.bindPopup(popup_34aca23d91d8faa6f636f25c33c45c04)
+        ;
+
+        
+    
+    
+                marker_8c9e32e7a7f4068fa43ceffe34b79dd5.setIcon(icon_e78b807187216a45b7cd469666247391);
+            
+    
+            var marker_85eafbeac21a9fe5ff93978792a8bfe4 = L.marker(
+                [25.2769, 55.2962],
+                {
+}
+            ).addTo(map_28e32a88b157c6dd42399f4228638620);
+        
+    
+            var icon_132c88ad0fec895ce1aa65e09547599f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3c7733ea0ef697f07956ee6a6c1f35cc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e672232e067c5963166f0dce05237480 = $(`<div id="html_e672232e067c5963166f0dce05237480" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; max-width: 250px;">                 <h4 style="margin: 0 0 5px 0; color: #333;">Ramez</h4>                 <p style="margin: 2px 0; font-size: 12px; color: #666;">                     <strong>Type:</strong> Grocery Store<br>                     <strong>Location:</strong> Sharjah<br>                     <strong>Address:</strong> Not available<br>                     <strong>Phone:</strong> Not available<br>                     <strong>Rating:</strong>  N/A<br>                     <strong>Hours:</strong> Not available                 </p>                                  <div style='margin: 5px 0;'></div>             </div>             </div>`)[0];
+                popup_3c7733ea0ef697f07956ee6a6c1f35cc.setContent(html_e672232e067c5963166f0dce05237480);
+            
+        
+
+        marker_85eafbeac21a9fe5ff93978792a8bfe4.bindPopup(popup_3c7733ea0ef697f07956ee6a6c1f35cc)
+        ;
+
+        
+    
+    
+                marker_85eafbeac21a9fe5ff93978792a8bfe4.setIcon(icon_132c88ad0fec895ce1aa65e09547599f);
+            
+    
+            var marker_6a02f1f6183b5892f6aa74e16029c4e4 = L.marker(
+                [25.2769, 55.2962],
+                {
+}
+            ).addTo(map_28e32a88b157c6dd42399f4228638620);
+        
+    
+            var icon_32a0973ef9117d9a92faad7bc6b2c572 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a5623b84fee000c43488e5ed83e5b53d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_47d8d798362f8416d2b6d74ee476b645 = $(`<div id="html_47d8d798362f8416d2b6d74ee476b645" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; max-width: 250px;">                 <h4 style="margin: 0 0 5px 0; color: #333;">Hashim</h4>                 <p style="margin: 2px 0; font-size: 12px; color: #666;">                     <strong>Type:</strong> Grocery Store<br>                     <strong>Location:</strong> Sharjah<br>                     <strong>Address:</strong> Not available<br>                     <strong>Phone:</strong> Not available<br>                     <strong>Rating:</strong>  N/A<br>                     <strong>Hours:</strong> Not available                 </p>                                  <div style='margin: 5px 0;'></div>             </div>             </div>`)[0];
+                popup_a5623b84fee000c43488e5ed83e5b53d.setContent(html_47d8d798362f8416d2b6d74ee476b645);
+            
+        
+
+        marker_6a02f1f6183b5892f6aa74e16029c4e4.bindPopup(popup_a5623b84fee000c43488e5ed83e5b53d)
+        ;
+
+        
+    
+    
+                marker_6a02f1f6183b5892f6aa74e16029c4e4.setIcon(icon_32a0973ef9117d9a92faad7bc6b2c572);
+            
+    
+            var marker_eef2eff74cfbd9fd901e060152f59c38 = L.marker(
+                [25.2769, 55.2962],
+                {
+}
+            ).addTo(map_28e32a88b157c6dd42399f4228638620);
+        
+    
+            var icon_7bf7463b0d67486b97ce7159163bed07 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightgreen",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9cb82ce0d55d8a2355d4cb5edd60b96c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_024a4a1550887331327e4aadfce34f1e = $(`<div id="html_024a4a1550887331327e4aadfce34f1e" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; max-width: 250px;">                 <h4 style="margin: 0 0 5px 0; color: #333;">Sharjah Coop</h4>                 <p style="margin: 2px 0; font-size: 12px; color: #666;">                     <strong>Type:</strong> Grocery Store<br>                     <strong>Location:</strong> Sharjah<br>                     <strong>Address:</strong> Not available<br>                     <strong>Phone:</strong> Not available<br>                     <strong>Rating:</strong>  N/A<br>                     <strong>Hours:</strong> Not available                 </p>                                  <div style='margin: 5px 0;'></div>             </div>             </div>`)[0];
+                popup_9cb82ce0d55d8a2355d4cb5edd60b96c.setContent(html_024a4a1550887331327e4aadfce34f1e);
+            
+        
+
+        marker_eef2eff74cfbd9fd901e060152f59c38.bindPopup(popup_9cb82ce0d55d8a2355d4cb5edd60b96c)
+        ;
+
+        
+    
+    
+                marker_eef2eff74cfbd9fd901e060152f59c38.setIcon(icon_7bf7463b0d67486b97ce7159163bed07);
+            
+    
+            var feature_group_2d2e6ae59f90281138b5d9c62a63ac38 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_82cd7451b32754c3e9bdc8d00bfcf37e = L.marker(
+                [25.2769, 55.2962],
+                {
+}
+            ).addTo(feature_group_2d2e6ae59f90281138b5d9c62a63ac38);
+        
+    
+            var icon_11d549ff3594c950568b593414316380 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_594cbde5273a9ef40fc2801ce626fd84 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8e0c0876e6ffd6cd8d28ce3c80538af3 = $(`<div id="html_8e0c0876e6ffd6cd8d28ce3c80538af3" style="width: 100.0%; height: 100.0%;">Lulu</div>`)[0];
+                popup_594cbde5273a9ef40fc2801ce626fd84.setContent(html_8e0c0876e6ffd6cd8d28ce3c80538af3);
+            
+        
+
+        marker_82cd7451b32754c3e9bdc8d00bfcf37e.bindPopup(popup_594cbde5273a9ef40fc2801ce626fd84)
+        ;
+
+        
+    
+    
+                marker_82cd7451b32754c3e9bdc8d00bfcf37e.setIcon(icon_11d549ff3594c950568b593414316380);
+            
+    
+            var marker_09fabc6ac82be5c74ca608402e62110d = L.marker(
+                [25.2769, 55.2962],
+                {
+}
+            ).addTo(feature_group_2d2e6ae59f90281138b5d9c62a63ac38);
+        
+    
+            var icon_4a605b00f2e89f3de6515b6b7ec43a3c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a0c20df29d349e256f024db7af3bb777 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5d8ec6b7507b7ed16e8a25cb91a0f6e5 = $(`<div id="html_5d8ec6b7507b7ed16e8a25cb91a0f6e5" style="width: 100.0%; height: 100.0%;">Nesto</div>`)[0];
+                popup_a0c20df29d349e256f024db7af3bb777.setContent(html_5d8ec6b7507b7ed16e8a25cb91a0f6e5);
+            
+        
+
+        marker_09fabc6ac82be5c74ca608402e62110d.bindPopup(popup_a0c20df29d349e256f024db7af3bb777)
+        ;
+
+        
+    
+    
+                marker_09fabc6ac82be5c74ca608402e62110d.setIcon(icon_4a605b00f2e89f3de6515b6b7ec43a3c);
+            
+    
+            var marker_c94b4cd4986f0a412d7d3c4c81548e25 = L.marker(
+                [25.2769, 55.2962],
+                {
+}
+            ).addTo(feature_group_2d2e6ae59f90281138b5d9c62a63ac38);
+        
+    
+            var icon_f4f311bc4f23da12231ed7182240b652 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7dc0f74c5b1846d1ee27e50f6bdff4fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_df431dabaf9abbadf176c820c4823c0b = $(`<div id="html_df431dabaf9abbadf176c820c4823c0b" style="width: 100.0%; height: 100.0%;">LuLu</div>`)[0];
+                popup_7dc0f74c5b1846d1ee27e50f6bdff4fa.setContent(html_df431dabaf9abbadf176c820c4823c0b);
+            
+        
+
+        marker_c94b4cd4986f0a412d7d3c4c81548e25.bindPopup(popup_7dc0f74c5b1846d1ee27e50f6bdff4fa)
+        ;
+
+        
+    
+    
+                marker_c94b4cd4986f0a412d7d3c4c81548e25.setIcon(icon_f4f311bc4f23da12231ed7182240b652);
+            
+    
+            var marker_ff772e7dd2fa1323ae4017122fc77ffd = L.marker(
+                [25.2769, 55.2962],
+                {
+}
+            ).addTo(feature_group_2d2e6ae59f90281138b5d9c62a63ac38);
+        
+    
+            var icon_9684bcbdec3181598f759bae0e4c4f71 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_797007f880483180800fac7c228ee77b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b196c8117506ee000932dcccfc528004 = $(`<div id="html_b196c8117506ee000932dcccfc528004" style="width: 100.0%; height: 100.0%;">Ramez</div>`)[0];
+                popup_797007f880483180800fac7c228ee77b.setContent(html_b196c8117506ee000932dcccfc528004);
+            
+        
+
+        marker_ff772e7dd2fa1323ae4017122fc77ffd.bindPopup(popup_797007f880483180800fac7c228ee77b)
+        ;
+
+        
+    
+    
+                marker_ff772e7dd2fa1323ae4017122fc77ffd.setIcon(icon_9684bcbdec3181598f759bae0e4c4f71);
+            
+    
+            var marker_a2a6fa6ce2ddfe50bedbeff3c5a27898 = L.marker(
+                [25.2769, 55.2962],
+                {
+}
+            ).addTo(feature_group_2d2e6ae59f90281138b5d9c62a63ac38);
+        
+    
+            var icon_6b8c0f43a65d855ee020454848e62743 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9c58089e1c4acd126162630a3edb7229 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fbb80c3f1247a7ebaf8701fa0d0ac320 = $(`<div id="html_fbb80c3f1247a7ebaf8701fa0d0ac320" style="width: 100.0%; height: 100.0%;">Hashim</div>`)[0];
+                popup_9c58089e1c4acd126162630a3edb7229.setContent(html_fbb80c3f1247a7ebaf8701fa0d0ac320);
+            
+        
+
+        marker_a2a6fa6ce2ddfe50bedbeff3c5a27898.bindPopup(popup_9c58089e1c4acd126162630a3edb7229)
+        ;
+
+        
+    
+    
+                marker_a2a6fa6ce2ddfe50bedbeff3c5a27898.setIcon(icon_6b8c0f43a65d855ee020454848e62743);
+            
+    
+            var marker_22a56956c74b45c26c57b76efd33730a = L.marker(
+                [25.2769, 55.2962],
+                {
+}
+            ).addTo(feature_group_2d2e6ae59f90281138b5d9c62a63ac38);
+        
+    
+            var icon_f200e460da0f23bad22274e922e186ff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a66f7bb5f9e60ba8a6bf9cd684ff3889 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9aa7182aa4157db5a10f0e427082e79b = $(`<div id="html_9aa7182aa4157db5a10f0e427082e79b" style="width: 100.0%; height: 100.0%;">Sharjah Coop</div>`)[0];
+                popup_a66f7bb5f9e60ba8a6bf9cd684ff3889.setContent(html_9aa7182aa4157db5a10f0e427082e79b);
+            
+        
+
+        marker_22a56956c74b45c26c57b76efd33730a.bindPopup(popup_a66f7bb5f9e60ba8a6bf9cd684ff3889)
+        ;
+
+        
+    
+    
+                marker_22a56956c74b45c26c57b76efd33730a.setIcon(icon_f200e460da0f23bad22274e922e186ff);
+            
+    
+            feature_group_2d2e6ae59f90281138b5d9c62a63ac38.addTo(map_28e32a88b157c6dd42399f4228638620);
+        
+    
+            var layer_control_6977fbfa34ed11597b4ceac6d62204e3_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_b5300f0c136bb809684a54dc610849ad,
+                },
+                overlays :  {
+                    "Grocery Store" : feature_group_2d2e6ae59f90281138b5d9c62a63ac38,
+                },
+            };
+            let layer_control_6977fbfa34ed11597b4ceac6d62204e3 = L.control.layers(
+                layer_control_6977fbfa34ed11597b4ceac6d62204e3_layers.base_layers,
+                layer_control_6977fbfa34ed11597b4ceac6d62204e3_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_28e32a88b157c6dd42399f4228638620);
+
+        
+</script>
+</html>

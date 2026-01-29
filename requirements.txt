@@ -1,0 +1,57 @@
+# Core dependencies
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# Async HTTP client
+aiohttp>=3.8.0
+
+# Database
+psycopg2-binary>=2.9.0
+
+# GUI framework
+PyQt6>=6.5.0
+PyQt6-WebEngine>=6.5.0
+
+# Mapping and visualization
+folium>=0.14.0
+geopandas>=0.13.0
+plotly>=5.15.0
+
+# Scheduling
+schedule>=1.2.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Configuration management
+PyYAML>=6.0.1
+python-dotenv>=1.0.0
+
+# Development and testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.5.0
+
+# Optional: For better web scraping
+lxml>=4.9.0
+html5lib>=1.1
+
+# Optional: For data visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Optional: For better logging
+colorlog>=6.7.0
+
+# Optional: For caching
+redis>=4.6.0
+
+# Optional: For API development
+fastapi>=0.104.0
+uvicorn>=0.24.0

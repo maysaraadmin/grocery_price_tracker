@@ -1,0 +1,138 @@
+# Grocery Price Tracker Configuration
+
+# Database Configuration
+database:
+  type: "postgresql"  # sqlite, postgresql
+  host: "localhost"
+  port: 5432
+  database: "grocery_price_tracker"
+  user: "postgres"
+  password: "postgres"
+  backup_enabled: true
+  backup_interval: 3600  # 1 hour
+  connection_timeout: 30
+  
+  # SQLite fallback (if PostgreSQL is not available)
+  sqlite:
+    path: "data/prices.db"
+    backup_enabled: true
+    backup_interval: 3600
+    connection_timeout: 30
+
+# Search Configuration
+search:
+  max_workers: 12
+  timeout: 30
+  retry_attempts: 3
+  retry_delay: 1.0
+  cache_ttl: 300  # 5 minutes
+  enable_logging: true
+  max_results_per_store: 10
+
+# Cache Configuration
+cache:
+  type: "memory"  # memory, file, redis
+  ttl: 300
+  max_size: 1000
+  file_path: "data/cache"
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file_path: "data/logs/app.log"
+  max_file_size: 10485760  # 10MB
+  backup_count: 5
+
+# GUI Configuration
+gui:
+  window_title: "Grocery Price Tracker"
+  window_size: [1200, 800]
+  theme: "light"
+  auto_refresh: true
+  refresh_interval: 300  # 5 minutes
+
+# API Configuration
+api:
+  enabled: false
+  host: "localhost"
+  port: 8000
+  cors_enabled: true
+  rate_limit: 100  # requests per minute
+
+# Store Configurations
+stores:
+  lulu:
+    url: "https://www.luluhypermarket.com"
+    search_endpoint: "/search"
+    currency: "AED"
+    requires_selenium: true
+    note: "Lulu Hypermarket UAE"
+  
+  carrefour:
+    url: "https://www.carrefouruae.com"
+    search_endpoint: "/search"
+    currency: "AED"
+    requires_selenium: true
+    note: "Carrefour UAE"
+    
+  nesto:
+    url: "https://www.nesto.com"
+    search_endpoint: "/search"
+    currency: "AED"
+    requires_selenium: true
+    note: "Nesto Hypermarket UAE"
+    
+  sharjah_coop:
+    url: "https://www.sharjahcoop.ae"
+    search_endpoint: "/search"
+    currency: "AED"
+    requires_selenium: false
+    note: "Sharjah Co-operative Society"
+
+# Basic Necessities Configuration
+necessities:
+  dairy_and_eggs:
+    - id: "milk_full_1l"
+      name: "Fresh Milk Full Cream"
+      brand_optional: true
+      unit: "1 L"
+      category: "dairy"
+      keywords: ["milk", "full cream", "fresh milk"]
+    
+    - id: "eggs_white_30"
+      name: "White Eggs"
+      brand_optional: true
+      unit: "30 pcs"
+      category: "eggs"
+      keywords: ["eggs", "white eggs", "30 eggs"]
+  
+  fruits:
+    - id: "apples_1kg"
+      name: "Apples"
+      brand_optional: false
+      unit: "1 kg"
+      category: "fruit"
+      keywords: ["apple", "apples"]
+    
+    - id: "bananas_1kg"
+      name: "Bananas"
+      brand_optional: false
+      unit: "1 kg"
+      category: "fruit"
+      keywords: ["banana", "bananas"]
+  
+  vegetables:
+    - id: "tomatoes_1kg"
+      name: "Tomatoes"
+      brand_optional: false
+      unit: "1 kg"
+      category: "vegetable"
+      keywords: ["tomato", "tomatoes"]
+    
+    - id: "potatoes_2kg"
+      name: "Potatoes"
+      brand_optional: false
+      unit: "2 kg"
+      category: "vegetable"
+      keywords: ["potato", "potatoes"]

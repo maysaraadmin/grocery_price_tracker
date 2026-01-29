@@ -1,0 +1,143 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lulu",
+        "type": "Grocery Store",
+        "location": "Sharjah",
+        "address": "",
+        "phone": "",
+        "rating": 0,
+        "opening_hours": "",
+        "website": "",
+        "online_ordering": false,
+        "features": [],
+        "source": "2gis"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.2962,
+          25.2769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nesto",
+        "type": "Grocery Store",
+        "location": "Sharjah",
+        "address": "",
+        "phone": "",
+        "rating": 0,
+        "opening_hours": "",
+        "website": "",
+        "online_ordering": false,
+        "features": [],
+        "source": "2gis"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.2962,
+          25.2769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "LuLu",
+        "type": "Grocery Store",
+        "location": "Sharjah",
+        "address": "",
+        "phone": "",
+        "rating": 0,
+        "opening_hours": "",
+        "website": "",
+        "online_ordering": false,
+        "features": [],
+        "source": "2gis"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.2962,
+          25.2769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ramez",
+        "type": "Grocery Store",
+        "location": "Sharjah",
+        "address": "",
+        "phone": "",
+        "rating": 0,
+        "opening_hours": "",
+        "website": "",
+        "online_ordering": false,
+        "features": [],
+        "source": "2gis"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.2962,
+          25.2769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hashim",
+        "type": "Grocery Store",
+        "location": "Sharjah",
+        "address": "",
+        "phone": "",
+        "rating": 0,
+        "opening_hours": "",
+        "website": "",
+        "online_ordering": false,
+        "features": [],
+        "source": "2gis"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.2962,
+          25.2769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sharjah Coop",
+        "type": "Grocery Store",
+        "location": "Sharjah",
+        "address": "",
+        "phone": "",
+        "rating": 0,
+        "opening_hours": "",
+        "website": "",
+        "online_ordering": false,
+        "features": [],
+        "source": "2gis"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.2962,
+          25.2769
+        ]
+      }
+    }
+  ]
+}

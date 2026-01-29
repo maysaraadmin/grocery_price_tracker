@@ -1,0 +1,206 @@
+{
+  "dairy_and_eggs": [
+    {
+      "id": "milk_full_1l",
+      "name": "Fresh Milk Full Cream",
+      "brand_optional": true,
+      "unit": "1 L",
+      "category": "dairy",
+      "keywords": ["milk", "full cream", "fresh milk"]
+    },
+    {
+      "id": "milk_lowfat_1l",
+      "name": "Fresh Milk Low Fat",
+      "brand_optional": true,
+      "unit": "1 L",
+      "category": "dairy",
+      "keywords": ["milk", "low fat", "fresh milk"]
+    },
+    {
+      "id": "uht_milk_1l",
+      "name": "UHT Long Life Milk",
+      "brand_optional": true,
+      "unit": "1 L",
+      "category": "dairy",
+      "keywords": ["uht milk", "long life milk"]
+    },
+    {
+      "id": "eggs_white_30",
+      "name": "White Eggs",
+      "brand_optional": true,
+      "unit": "30 pcs",
+      "category": "eggs",
+      "keywords": ["eggs", "white eggs", "30 eggs"]
+    },
+    {
+      "id": "eggs_brown_30",
+      "name": "Brown Eggs",
+      "brand_optional": true,
+      "unit": "30 pcs",
+      "category": "eggs",
+      "keywords": ["eggs", "brown eggs"]
+    }
+  ],
+  "chicken_and_meat": [
+    {
+      "id": "chicken_whole_1kg",
+      "name": "Whole Chicken Fresh",
+      "brand_optional": true,
+      "unit": "1 kg",
+      "category": "chicken",
+      "keywords": ["whole chicken", "fresh chicken"]
+    },
+    {
+      "id": "chicken_breast_1kg",
+      "name": "Chicken Breast",
+      "brand_optional": true,
+      "unit": "1 kg",
+      "category": "chicken",
+      "keywords": ["chicken breast", "boneless chicken"]
+    },
+    {
+      "id": "chicken_frozen_1kg",
+      "name": "Frozen Whole Chicken",
+      "brand_optional": true,
+      "unit": "1 kg",
+      "category": "chicken",
+      "keywords": ["frozen chicken", "whole frozen chicken"]
+    },
+    {
+      "id": "beef_mince_1kg",
+      "name": "Beef Mince",
+      "brand_optional": true,
+      "unit": "1 kg",
+      "category": "meat",
+      "keywords": ["beef mince", "ground beef"]
+    }
+  ],
+  "fruits": [
+    {
+      "id": "apples_1kg",
+      "name": "Apples",
+      "brand_optional": false,
+      "unit": "1 kg",
+      "category": "fruit",
+      "keywords": ["apple", "apples"]
+    },
+    {
+      "id": "bananas_1kg",
+      "name": "Bananas",
+      "brand_optional": false,
+      "unit": "1 kg",
+      "category": "fruit",
+      "keywords": ["banana", "bananas"]
+    },
+    {
+      "id": "oranges_1kg",
+      "name": "Oranges",
+      "brand_optional": false,
+      "unit": "1 kg",
+      "category": "fruit",
+      "keywords": ["orange", "oranges"]
+    },
+    {
+      "id": "dates_1kg",
+      "name": "Dates",
+      "brand_optional": false,
+      "unit": "1 kg",
+      "category": "fruit",
+      "keywords": ["dates", "ajwa", "khajoor"]
+    }
+  ],
+  "vegetables": [
+    {
+      "id": "tomatoes_1kg",
+      "name": "Tomatoes",
+      "brand_optional": false,
+      "unit": "1 kg",
+      "category": "vegetable",
+      "keywords": ["tomato", "tomatoes"]
+    },
+    {
+      "id": "potatoes_2kg",
+      "name": "Potatoes",
+      "brand_optional": false,
+      "unit": "2 kg",
+      "category": "vegetable",
+      "keywords": ["potato", "potatoes"]
+    },
+    {
+      "id": "onions_2kg",
+      "name": "Onions",
+      "brand_optional": false,
+      "unit": "2 kg",
+      "category": "vegetable",
+      "keywords": ["onion", "onions"]
+    },
+    {
+      "id": "carrots_1kg",
+      "name": "Carrots",
+      "brand_optional": false,
+      "unit": "1 kg",
+      "category": "vegetable",
+      "keywords": ["carrot", "carrots"]
+    }
+  ],
+  "grains_and_staples": [
+    {
+      "id": "basmati_rice_5kg",
+      "name": "Basmati Rice",
+      "brand_optional": true,
+      "unit": "5 kg",
+      "category": "grain",
+      "keywords": ["basmati rice", "rice"]
+    },
+    {
+      "id": "wheat_flour_5kg",
+      "name": "Wheat Flour",
+      "brand_optional": true,
+      "unit": "5 kg",
+      "category": "grain",
+      "keywords": ["wheat flour", "atta"]
+    },
+    {
+      "id": "sugar_2kg",
+      "name": "White Sugar",
+      "brand_optional": true,
+      "unit": "2 kg",
+      "category": "staple",
+      "keywords": ["sugar", "white sugar"]
+    },
+    {
+      "id": "salt_1kg",
+      "name": "Salt",
+      "brand_optional": true,
+      "unit": "1 kg",
+      "category": "staple",
+      "keywords": ["salt"]
+    }
+  ],
+  "cooking_oils": [
+    {
+      "id": "sunflower_oil_1_8l",
+      "name": "Sunflower Oil",
+      "brand_optional": true,
+      "unit": "1.8 L",
+      "category": "oil",
+      "keywords": ["sunflower oil", "cooking oil"]
+    },
+    {
+      "id": "vegetable_oil_1_8l",
+      "name": "Vegetable Oil",
+      "brand_optional": true,
+      "unit": "1.8 L",
+      "category": "oil",
+      "keywords": ["vegetable oil"]
+    },
+    {
+      "id": "olive_oil_1l",
+      "name": "Olive Oil",
+      "brand_optional": true,
+      "unit": "1 L",
+      "category": "oil",
+      "keywords": ["olive oil", "extra virgin"]
+    }
+  ]
+}

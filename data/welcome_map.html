@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery Price Tracker - Store Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        #map {
+            height: 100vh;
+            width: 100%;
+        }
+        .welcome-overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(255, 255, 255, 0.95);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 400px;
+            z-index: 1000;
+        }
+        .welcome-overlay h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .welcome-overlay p {
+            color: #6c757d;
+            margin: 10px 0;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 15px 0;
+        }
+        .stat {
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 24px;
+            font-weight: bold;
+            color: #007bff;
+        }
+        .stat-label {
+            font-size: 12px;
+            color: #6c757d;
+        }
+        .features {
+            margin-top: 15px;
+            text-align: center;
+        }
+        .feature {
+            display: inline-block;
+            margin: 5px;
+            padding: 5px 10px;
+            background: #007bff;
+            color: white;
+            border-radius: 15px;
+            font-size: 12px;
+            text-decoration: none;
+        }
+        .feature:hover {
+            background: #0056b3;
+        }
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: rgba(255, 255, 255, 0.8);
+            border: none;
+            border-radius: 5px;
+            padding: 5px 10px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+        .close-btn:hover {
+            background: rgba(255, 255, 255, 1.0);
+        }
+    </style>
+</head>
+<body>
+    <div id="map"></div>
+    
+    <div class="welcome-overlay">
+        <h1>🛒️ Grocery Price Tracker</h1>
+        <p>Welcome to the most comprehensive grocery price comparison platform in the UAE!</p>
+        
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-number">40+</div>
+                <div class="stat-label">Stores</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">134</div>
+                <div class="stat-label">Offers</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">5</div>
+                <div class="stat-label">Data Sources</div>
+            </div>
+        </div>
+        
+        <div class="features">
+            <div class="feature">🗺️ Interactive Maps</div>
+            <div class="feature">💰 Price Comparison</div>
+            <div class="feature">🔍 Store Discovery</div>
+            <div class="feature">📍 Location Intelligence</div>
+        </div>
+        
+        <p style="margin-top: 15px;">
+            <strong>🚀 Generate your first map:</strong><br>
+            Select a map type and click "Generate Map" to visualize store locations!
+        </p>
+        
+        <button class="close-btn" onclick="this.parentElement.style.display='none'">✕ Close</button>
+    </div>
+    
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        // Initialize map centered on Sharjah
+        var map = L.map('map').setView([25.2769, 55.2962], 12);
+        
+        // Add OpenStreetMap tiles
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '© OpenStreetMap contributors'
+        }).addTo(map);
+        
+        // Add sample markers for demonstration
+        var sampleStores = [
+            {
+                name: "Carrefour",
+                location: [25.2769, 55.2962],
+                address: "Sharjah City Centre",
+                rating: 4.4,
+                phone: "800 73232"
+            },
+            {
+                name: "LuLu Hypermarket",
+                location: [25.3225, 55.3830],
+                address: "Al Wahda Street",
+                rating: 4.1,
+                phone: "06 533 2220"
+            },
+            {
+                name: "Spinneys",
+                location: [25.3225, 55.3830],
+                address: "King Faisal Street",
+                rating: 4.3,
+                phone: "600 575756"
+            },
+            {
+                name: "Nesto Hypermarket",
+                location: [25.3225, 55.3830],
+                address: "Butina - nearby Zulekha Hospital",
+                rating: 4.2,
+                phone: "06 553 8799"
+            }
+        ];
+        
+        // Add markers to map
+        sampleStores.forEach(function(store) {
+            var marker = L.marker(store.location).addTo(map);
+            
+            var popupContent = `
+                <div style="font-family: Arial, sans-serif; max-width: 200px;">
+                    <h4 style="margin: 0 0 5px 0; color: #333;">${store.name}</h4>
+                    <p style="margin: 2px 0; font-size: 12px; color: #666;">
+                        <strong>📍 Address:</strong> ${store.address}<br>
+                        <strong>📞 Phone:</strong> ${store.phone}<br>
+                        <strong>⭐ Rating:</strong> ${store.rating}/5
+                    </p>
+                </div>
+            `;
+            
+            marker.bindPopup(popupContent);
+        });
+        
+        // Add scale control
+        L.control.scale().addTo(map);
+        
+        // Add full screen control
+        L.control.fullscreen().addTo(map);
+        
+        // Add layer control
+        L.control.layers().addTo(map);
+        
+        // Add attribution
+        L.control.attribution({
+            position: 'bottomright'
+        }).addTo(map);
+        
+        // Close welcome overlay after 5 seconds
+        setTimeout(function() {
+            var overlay = document.querySelector('.welcome-overlay');
+            if (overlay) {
+                overlay.style.display = 'none';
+            }
+        }, 5000);
+        
+        // Close button functionality
+        document.querySelector('.close-btn').addEventListener('click', function() {
+            var overlay = document.querySelector('.welcome-overlay');
+            if (overlay) {
+                overlay.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>

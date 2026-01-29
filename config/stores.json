@@ -1,0 +1,146 @@
+{
+  "lulu": {
+    "id": "lulu",
+    "name": "Lulu Hypermarket",
+    "url": "https://www.luluhypermarket.com",
+    "search_endpoint": "/search",
+    "currency": "AED",
+    "requires_selenium": true,
+    "note": "Lulu Hypermarket UAE - Largest retail chain",
+    "location": "UAE",
+    "features": ["parking", "pharmacy", "atm", "bakery", "butcher", "seafood", "deli", "organic", "halal"],
+    "contact_info": {
+      "phone": "+971-4-1234567",
+      "website": "https://www.luluhypermarket.com",
+      "email": "customer@luluhypermarket.com"
+    }
+  },
+  "carrefour": {
+    "id": "carrefour",
+    "name": "Carrefour",
+    "url": "https://www.carrefouruae.com",
+    "search_endpoint": "/search",
+    "currency": "AED",
+    "requires_selenium": true,
+    "note": "Carrefour UAE - French hypermarket chain",
+    "location": "UAE",
+    "features": ["parking", "pharmacy", "atm", "bakery", "butcher", "seafood", "deli", "organic", "halal"],
+    "contact_info": {
+      "phone": "+971-4-2345678",
+      "website": "https://www.carrefouruae.com",
+      "email": "customer@carrefour.ae"
+    }
+  },
+  "nesto": {
+    "id": "nesto",
+    "name": "Nesto Hypermarket",
+    "url": "https://www.nesto.com",
+    "search_endpoint": "/search",
+    "currency": "AED",
+    "requires_selenium": true,
+    "note": "Nesto Hypermarket - Regional chain",
+    "location": "UAE",
+    "features": ["parking", "pharmacy", "atm", "bakery", "butcher", "seafood", "deli", "halal"],
+    "contact_info": {
+      "phone": "+971-4-3456789",
+      "website": "https://www.nesto.com",
+      "email": "info@nesto.com"
+    }
+  },
+  "sharjah_coop": {
+    "id": "sharjah_coop",
+    "name": "Sharjah Co-operative Society",
+    "url": "https://www.sharjahcoop.ae",
+    "search_endpoint": "/search",
+    "currency": "AED",
+    "requires_selenium": false,
+    "note": "Sharjah Co-operative Society - Local chain",
+    "location": "Sharjah, UAE",
+    "features": ["parking", "local_products", "butcher", "bakery", "atm"],
+    "contact_info": {
+      "phone": "+971-6-1234567",
+      "website": "https://www.sharjahcoop.ae",
+      "email": "info@sharjahcoop.ae"
+    }
+  },
+  "union_coop": {
+    "id": "union_coop",
+    "name": "Union Co-operative Society",
+    "url": "https://www.unioncoop.ae",
+    "search_endpoint": "/search",
+    "currency": "AED",
+    "requires_selenium": false,
+    "note": "Union Co-operative Society - Local chain",
+    "location": "UAE",
+    "features": ["parking", "local_products", "butcher", "bakery", "atm"],
+    "contact_info": {
+      "phone": "+971-4-4567890",
+      "website": "https://www.unioncoop.ae",
+      "email": "info@unioncoop.ae"
+    }
+  },
+  "al_maya": {
+    "id": "al_maya",
+    "name": "Al Maya",
+    "url": "https://www.almaya.com",
+    "search_endpoint": "/search",
+    "currency": "AED",
+    "requires_selenium": true,
+    "note": "Al Maya - Regional supermarket chain",
+    "location": "UAE",
+    "features": ["parking", "pharmacy", "atm", "bakery", "butcher", "seafood", "deli", "halal"],
+    "contact_info": {
+      "phone": "+971-4-5678901",
+      "website": "https://www.almaya.com",
+      "email": "customerservice@almaya.com"
+    }
+  },
+  "spinneys": {
+    "id": "spinneys",
+    "name": "Spinneys",
+    "url": "https://www.spinneys.com",
+    "search_endpoint": "/search",
+    "currency": "AED",
+    "requires_selenium": true,
+    "note": "Spinneys - Dubai-based chain",
+    "location": "UAE",
+    "features": ["parking", "pharmacy", "atm", "bakery", "butcher", "seafood", "deli", "halal"],
+    "contact_info": {
+      "phone": "+971-4-6789012",
+      "website": "https://www.spinneys.com",
+      "email": "customerservice@spinneys.com"
+    }
+  },
+  "choithram": {
+    "id": "choithram",
+    "name": "Choithram",
+    "url": "https://www.choithram.com",
+    "search_endpoint": "/search",
+    "currency": "AED",
+    "requires_selenium": true,
+    "note": "Choithram - Indian supermarket chain",
+    "location": "UAE",
+    "features": ["parking", "pharmacy", "atm", "bakery", "butcher", "seafood", "deli", "halal"],
+    "contact_info": {
+      "phone": "+971-4-7890123",
+      "website": "https://www.choithram.com",
+      "email": "customerservice@choithram.com"
+    }
+  },
+  "westzone": {
+    "id": "westzone",
+    "name": "West Zone",
+    "url": "https://www.westzone.com",
+    "search_endpoint": "/search",
+    "currency": "AED",
+    "requires_selenium": true,
+    "note": "West Zone - Supermarket chain",
+    "location": "UAE",
+    "features": ["parking", "pharmacy", "atm", "bakery", "butcher", "seafood", "deli", "halal"],
+    "contact_info": {
+      "phone": "+971-4-8901234",
+      "website": "https://www.westzone.com",
+      "email": "info@westzone.com"
+    }
+  }
+}

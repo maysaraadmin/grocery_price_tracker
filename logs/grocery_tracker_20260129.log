@@ -1,0 +1,889 @@
+2026-01-29 15:27:04 - app.gui.main_window - INFO - Starting GUI application
+2026-01-29 15:27:10 - app.services.scheduler - INFO - Price scheduler stopped
+2026-01-29 15:34:47 - app.services.leaflet_service - INFO - Found 13 offers in Sharjah from Leaflet Store
+2026-01-29 15:35:10 - app.services.leaflet_service - INFO - Found 13 offers in Sharjah from Leaflet Store
+2026-01-29 15:35:10 - app.services.store_discovery - INFO - Found 0 potential new stores from Leaflet Store
+2026-01-29 15:35:10 - app.services.store_discovery - INFO - Discovered 0 new stores
+2026-01-29 15:40:41 - app.services.wowdeals_service - INFO - Found 20 offers in Sharjah from WoWDeals
+2026-01-29 15:40:43 - app.services.wowdeals_service - INFO - Found 39 stores in Sharjah from WoWDeals
+2026-01-29 15:41:08 - app.services.leaflet_service - INFO - Found 13 offers in Sharjah from Leaflet Store
+2026-01-29 15:41:08 - app.services.store_discovery - INFO - Found 0 potential new stores from Leaflet Store
+2026-01-29 15:42:13 - app.services.wowdeals_service - INFO - Found 20 offers in Sharjah from WoWDeals
+2026-01-29 15:42:14 - app.services.wowdeals_service - INFO - Found 39 stores in Sharjah from WoWDeals
+2026-01-29 15:42:14 - app.services.store_discovery - INFO - Found 21 potential new stores from WoWDeals
+2026-01-29 15:42:14 - app.services.store_discovery - INFO - Discovered 19 new stores from all sources
+2026-01-29 16:16:38 - app.services.d4d_service - INFO - Found 0 offers in Sharjah/Ajman from D4D
+2026-01-29 16:16:39 - app.services.d4d_service - INFO - Found 0 offers in Sharjah/Ajman from D4D
+2026-01-29 16:16:42 - app.services.leaflet_service - INFO - Found 12 offers in Sharjah from Leaflet Store
+2026-01-29 16:16:42 - app.services.store_discovery - INFO - Found 0 potential new stores from Leaflet Store
+2026-01-29 16:16:45 - app.services.wowdeals_service - INFO - Found 20 offers in Sharjah from WoWDeals
+2026-01-29 16:16:46 - app.services.wowdeals_service - INFO - Found 39 stores in Sharjah from WoWDeals
+2026-01-29 16:16:46 - app.services.store_discovery - INFO - Found 21 potential new stores from WoWDeals
+2026-01-29 16:16:47 - app.services.d4d_service - INFO - Found 0 offers in Sharjah/Ajman from D4D
+2026-01-29 16:16:48 - app.services.d4d_service - INFO - Found 0 offers in Sharjah/Ajman from D4D
+2026-01-29 16:16:48 - app.services.store_discovery - INFO - Found 0 potential new stores from D4D
+2026-01-29 16:16:48 - app.services.store_discovery - INFO - Discovered 19 new stores from all sources
+2026-01-29 16:18:15 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 16:18:17 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 16:18:19 - app.services.leaflet_service - INFO - Found 12 offers in Sharjah from Leaflet Store
+2026-01-29 16:18:19 - app.services.store_discovery - INFO - Found 0 potential new stores from Leaflet Store
+2026-01-29 16:18:21 - app.services.wowdeals_service - INFO - Found 20 offers in Sharjah from WoWDeals
+2026-01-29 16:18:22 - app.services.wowdeals_service - INFO - Found 40 stores in Sharjah from WoWDeals
+2026-01-29 16:18:22 - app.services.store_discovery - INFO - Found 22 potential new stores from WoWDeals
+2026-01-29 16:18:25 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 16:18:27 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 16:18:27 - app.services.store_discovery - ERROR - Error discovering stores from D4D: 'pages'
+2026-01-29 16:18:27 - app.services.store_discovery - INFO - Discovered 21 new stores from all sources
+2026-01-29 16:21:21 - app.services.clicoffer_service - INFO - Found 7 offers in Sharjah/Ajman from ClicOffer
+2026-01-29 16:21:23 - app.services.clicoffer_service - INFO - Found 7 offers in Sharjah/Ajman from ClicOffer
+2026-01-29 16:21:25 - app.services.leaflet_service - INFO - Found 12 offers in Sharjah from Leaflet Store
+2026-01-29 16:21:25 - app.services.store_discovery - INFO - Found 0 potential new stores from Leaflet Store
+2026-01-29 16:21:27 - app.services.wowdeals_service - INFO - Found 20 offers in Sharjah from WoWDeals
+2026-01-29 16:21:28 - app.services.wowdeals_service - INFO - Found 39 stores in Sharjah from WoWDeals
+2026-01-29 16:21:28 - app.services.store_discovery - INFO - Found 20 potential new stores from WoWDeals
+2026-01-29 16:21:31 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 16:21:33 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 16:21:33 - app.services.store_discovery - ERROR - Error discovering stores from D4D: 'pages'
+2026-01-29 16:21:36 - app.services.clicoffer_service - INFO - Found 7 offers in Sharjah/Ajman from ClicOffer
+2026-01-29 16:21:40 - app.services.clicoffer_service - INFO - Found 7 offers in Sharjah/Ajman from ClicOffer
+2026-01-29 16:21:40 - app.services.store_discovery - INFO - Found 6 potential new stores from ClicOffer
+2026-01-29 16:21:40 - app.services.store_discovery - INFO - Discovered 21 new stores from all sources
+2026-01-29 16:29:25 - app.services.two_gis_service - INFO - Found 6 grocery stores in Sharjah from 2GIS
+2026-01-29 16:29:26 - app.services.two_gis_service - INFO - Found 6 grocery stores in Sharjah from 2GIS
+2026-01-29 16:29:26 - app.services.two_gis_service - INFO - Found 0 stores with rating >= 4.0
+2026-01-29 16:29:28 - app.services.two_gis_service - INFO - Found 6 grocery stores in Sharjah from 2GIS
+2026-01-29 16:29:28 - app.services.two_gis_service - INFO - Found 0 24-hour stores
+2026-01-29 16:29:29 - app.services.two_gis_service - INFO - Found 6 grocery stores in Sharjah from 2GIS
+2026-01-29 16:29:29 - app.services.two_gis_service - INFO - Found 0 stores with online ordering
+2026-01-29 16:29:31 - app.services.leaflet_service - INFO - Found 12 offers in Sharjah from Leaflet Store
+2026-01-29 16:29:31 - app.services.store_discovery - INFO - Found 0 potential new stores from Leaflet Store
+2026-01-29 16:29:33 - app.services.wowdeals_service - INFO - Found 20 offers in Sharjah from WoWDeals
+2026-01-29 16:29:35 - app.services.wowdeals_service - INFO - Found 39 stores in Sharjah from WoWDeals
+2026-01-29 16:29:35 - app.services.store_discovery - INFO - Found 19 potential new stores from WoWDeals
+2026-01-29 16:29:40 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 16:29:41 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 16:29:41 - app.services.store_discovery - ERROR - Error discovering stores from D4D: 'pages'
+2026-01-29 16:29:45 - app.services.clicoffer_service - INFO - Found 7 offers in Sharjah/Ajman from ClicOffer
+2026-01-29 16:29:51 - app.services.clicoffer_service - INFO - Found 7 offers in Sharjah/Ajman from ClicOffer
+2026-01-29 16:29:51 - app.services.store_discovery - INFO - Found 6 potential new stores from ClicOffer
+2026-01-29 16:29:54 - app.services.two_gis_service - INFO - Found 6 grocery stores in Sharjah from 2GIS
+2026-01-29 16:29:54 - app.services.store_discovery - INFO - Found 1 potential new stores from 2GIS
+2026-01-29 16:29:54 - app.services.store_discovery - INFO - Discovered 21 new stores from all sources
+2026-01-29 16:47:23 - __main__ - INFO - 🔧 Checking PyQt6 and mapping dependencies...
+2026-01-29 16:47:23 - __main__ - INFO - ✅ PyQt6 is already installed
+2026-01-29 16:47:23 - __main__ - INFO - ❌ PyQt6-WebEngine is not installed
+2026-01-29 16:47:30 - __main__ - INFO - ✅ folium is already installed
+2026-01-29 16:47:30 - __main__ - INFO - ✅ pandas is already installed
+2026-01-29 16:47:30 - __main__ - INFO - ✅ numpy is already installed
+2026-01-29 16:47:30 - __main__ - INFO - ✅ requests is already installed
+2026-01-29 16:47:30 - __main__ - INFO - ❌ beautifulsoup4 is not installed
+2026-01-29 16:47:30 - __main__ - INFO - 📦 Installing 2 missing packages...
+2026-01-29 16:47:30 - __main__ - INFO - Installing PyQt6-WebEngine...
+2026-01-29 16:49:03 - __main__ - INFO - ✅ Successfully installed PyQt6-WebEngine
+2026-01-29 16:49:03 - __main__ - INFO - Installing beautifulsoup4...
+2026-01-29 16:49:18 - __main__ - INFO - ✅ Successfully installed beautifulsoup4
+2026-01-29 16:49:18 - __main__ - INFO - ✅ All 2 packages installed successfully!
+2026-01-29 16:49:18 - __main__ - INFO - 🔍 Verifying PyQt6 installation...
+2026-01-29 16:49:19 - __main__ - INFO - ✅ PyQt6 and mapping packages verified successfully!
+2026-01-29 16:49:19 - __main__ - INFO - ✅ PyQt6 application created successfully!
+2026-01-29 16:49:23 - __main__ - INFO - 🔧 Checking PyQt6 and mapping dependencies...
+2026-01-29 16:49:23 - __main__ - INFO - ✅ PyQt6 is already installed
+2026-01-29 16:49:23 - __main__ - INFO - ❌ PyQt6-WebEngine is not installed
+2026-01-29 16:49:26 - __main__ - INFO - ✅ folium is already installed
+2026-01-29 16:49:26 - __main__ - INFO - ✅ pandas is already installed
+2026-01-29 16:49:26 - __main__ - INFO - ✅ numpy is already installed
+2026-01-29 16:49:26 - __main__ - INFO - ✅ requests is already installed
+2026-01-29 16:49:26 - __main__ - INFO - ❌ beautifulsoup4 is not installed
+2026-01-29 16:49:26 - __main__ - INFO - 📦 Installing 2 missing packages...
+2026-01-29 16:49:26 - __main__ - INFO - Installing PyQt6-WebEngine...
+2026-01-29 16:49:32 - __main__ - INFO - ✅ Successfully installed PyQt6-WebEngine
+2026-01-29 16:49:32 - __main__ - INFO - Installing beautifulsoup4...
+2026-01-29 16:49:38 - __main__ - INFO - ✅ Successfully installed beautifulsoup4
+2026-01-29 16:49:38 - __main__ - INFO - ✅ All 2 packages installed successfully!
+2026-01-29 16:49:38 - __main__ - INFO - 🔍 Verifying PyQt6 installation...
+2026-01-29 16:49:38 - __main__ - INFO - ✅ PyQt6 and mapping packages verified successfully!
+2026-01-29 16:49:38 - __main__ - INFO - ✅ PyQt6 application created successfully!
+2026-01-29 16:52:14 - app.services.wowdeals_service - INFO - Found 40 stores in Sharjah from WoWDeals
+2026-01-29 16:53:00 - app.services.wowdeals_service - INFO - Found 40 stores in Sharjah from WoWDeals
+2026-01-29 16:53:25 - app.services.wowdeals_service - INFO - Found 40 stores in Sharjah from WoWDeals
+2026-01-29 16:56:42 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 16:56:46 - app.services.clicoffer_service - INFO - Found 7 offers in Sharjah/Ajman from ClicOffer
+2026-01-29 16:56:48 - app.services.wowdeals_service - INFO - Found 40 stores in Sharjah from WoWDeals
+2026-01-29 16:56:50 - app.services.leaflet_service - INFO - Found 12 offers in Sharjah from Leaflet Store
+2026-01-29 16:56:52 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 16:56:55 - app.services.clicoffer_service - INFO - Found 7 offers in Sharjah/Ajman from ClicOffer
+2026-01-29 16:56:58 - app.services.wowdeals_service - INFO - Found 39 stores in Sharjah from WoWDeals
+2026-01-29 16:56:59 - app.services.leaflet_service - INFO - Found 12 offers in Sharjah from Leaflet Store
+2026-01-29 16:58:05 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 16:58:07 - app.services.clicoffer_service - INFO - Found 7 offers in Sharjah/Ajman from ClicOffer
+2026-01-29 16:58:10 - app.services.wowdeals_service - INFO - Found 40 stores in Sharjah from WoWDeals
+2026-01-29 16:58:11 - app.services.leaflet_service - INFO - Found 12 offers in Sharjah from Leaflet Store
+2026-01-29 16:58:13 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 16:58:16 - app.services.clicoffer_service - INFO - Found 7 offers in Sharjah/Ajman from ClicOffer
+2026-01-29 16:58:18 - app.services.wowdeals_service - INFO - Found 39 stores in Sharjah from WoWDeals
+2026-01-29 16:58:20 - app.services.leaflet_service - INFO - Found 12 offers in Sharjah from Leaflet Store
+2026-01-29 16:59:10 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 16:59:19 - app.services.clicoffer_service - INFO - Found 7 offers in Sharjah/Ajman from ClicOffer
+2026-01-29 16:59:21 - app.services.wowdeals_service - INFO - Found 40 stores in Sharjah from WoWDeals
+2026-01-29 16:59:22 - app.services.leaflet_service - INFO - Found 12 offers in Sharjah from Leaflet Store
+2026-01-29 17:00:04 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 17:00:30 - app.services.clicoffer_service - INFO - Found 7 offers in Sharjah/Ajman from ClicOffer
+2026-01-29 17:00:32 - app.services.wowdeals_service - INFO - Found 40 stores in Sharjah from WoWDeals
+2026-01-29 17:00:34 - app.services.leaflet_service - INFO - Found 12 offers in Sharjah from Leaflet Store
+2026-01-29 17:00:57 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 17:01:05 - app.services.clicoffer_service - INFO - Found 7 offers in Sharjah/Ajman from ClicOffer
+2026-01-29 17:01:07 - app.services.wowdeals_service - INFO - Found 40 stores in Sharjah from WoWDeals
+2026-01-29 17:01:09 - app.services.leaflet_service - INFO - Found 12 offers in Sharjah from Leaflet Store
+2026-01-29 17:03:35 - app.services.two_gis_service - INFO - Found 6 grocery stores in Sharjah from 2GIS
+2026-01-29 17:03:35 - app.services.mapping_service - ERROR - Error creating store map: module 'folium' has no attribute 'ScaleControl'
+2026-01-29 17:03:37 - app.services.mapping_service - INFO - Heatmap created successfully: data/2gis_heatmap.html
+2026-01-29 17:03:37 - app.services.mapping_service - INFO - GeoJSON exported successfully: data/2gis_stores.geojson
+2026-01-29 17:04:11 - app.services.two_gis_service - INFO - Found 6 grocery stores in Sharjah from 2GIS
+2026-01-29 17:04:11 - app.services.mapping_service - INFO - Store map created successfully: data/2gis_demo_map.html
+2026-01-29 17:04:12 - app.services.mapping_service - INFO - Heatmap created successfully: data/2gis_heatmap.html
+2026-01-29 17:04:12 - app.services.mapping_service - INFO - GeoJSON exported successfully: data/2gis_stores.geojson
+2026-01-29 17:07:21 - app.gui.pyqt_main_window - ERROR - Error loading initial data: 'PriceScheduler' object has no attribute 'start'
+2026-01-29 17:08:07 - app.gui.pyqt_main_window - ERROR - Error discovering stores: 'StoreDiscoveryService' object has no attribute 'get_new_store_suggestions'
+2026-01-29 17:10:45 - __main__ - ERROR - Failed to start application: 'QApplication' object has no attribute 'show'
+2026-01-29 17:11:37 - app.services.leaflet_service - INFO - Found 12 offers in Sharjah from Leaflet Store
+2026-01-29 17:11:37 - app.services.store_discovery - INFO - Found 0 potential new stores from Leaflet Store
+2026-01-29 17:11:40 - app.services.wowdeals_service - INFO - Found 20 offers in Sharjah from WoWDeals
+2026-01-29 17:11:41 - app.services.wowdeals_service - INFO - Found 40 stores in Sharjah from WoWDeals
+2026-01-29 17:11:41 - app.services.store_discovery - INFO - Found 20 potential new stores from WoWDeals
+2026-01-29 17:11:44 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 17:11:46 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 17:11:46 - app.services.store_discovery - ERROR - Error discovering stores from D4D: 'pages'
+2026-01-29 17:12:17 - app.services.clicoffer_service - ERROR - Error getting Sharjah/Ajman offers from ClicOffer: HTTPSConnectionPool(host='www.clicoffer.com', port=443): Read timed out. (read timeout=30)
+2026-01-29 17:14:08 - app.services.two_gis_service - INFO - Found 6 grocery stores in Sharjah from 2GIS
+2026-01-29 17:14:08 - app.services.mapping_service - INFO - Store map created successfully: data/test_map.html
+2026-01-29 17:14:44 - app.services.leaflet_service - INFO - Found 12 offers in Sharjah from Leaflet Store
+2026-01-29 17:14:44 - app.services.store_discovery - INFO - Found 0 potential new stores from Leaflet Store
+2026-01-29 17:14:46 - app.services.wowdeals_service - INFO - Found 20 offers in Sharjah from WoWDeals
+2026-01-29 17:14:47 - app.services.wowdeals_service - INFO - Found 39 stores in Sharjah from WoWDeals
+2026-01-29 17:14:48 - app.services.store_discovery - INFO - Found 19 potential new stores from WoWDeals
+2026-01-29 17:14:50 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 17:14:51 - app.services.d4d_service - INFO - Found 94 offers in Sharjah/Ajman from D4D
+2026-01-29 17:14:51 - app.services.store_discovery - ERROR - Error discovering stores from D4D: 'pages'
+2026-01-29 17:14:53 - app.services.clicoffer_service - INFO - Found 8 offers in Sharjah/Ajman from ClicOffer
+2026-01-29 17:14:56 - app.services.clicoffer_service - INFO - Found 8 offers in Sharjah/Ajman from ClicOffer
+2026-01-29 17:14:56 - app.services.store_discovery - INFO - Found 8 potential new stores from ClicOffer
+2026-01-29 17:14:58 - app.services.two_gis_service - INFO - Found 6 grocery stores in Sharjah from 2GIS
+2026-01-29 17:14:58 - app.services.store_discovery - INFO - Found 1 potential new stores from 2GIS
+2026-01-29 17:14:58 - app.services.store_discovery - INFO - Discovered 22 new stores from all sources
+2026-01-29 17:14:58 - app.gui.pyqt_main_window - ERROR - Error discovering stores: 'priority'
+2026-01-29 17:16:03 - app.services.leaflet_service - INFO - Found 12 offers in Sharjah from Leaflet Store
+2026-01-29 17:16:03 - app.services.store_discovery - INFO - Found 0 potential new stores from Leaflet Store
+2026-01-29 17:16:22 - app.services.wowdeals_service - ERROR - Error getting Sharjah offers from WoWDeals: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-01-29 17:16:22 - app.services.wowdeals_service - ERROR - Error getting Sharjah stores from WoWDeals: HTTPSConnectionPool(host='www.wowdeals.me', port=443): Max retries exceeded with url: /ae/sharjah (Caused by NameResolutionError("HTTPSConnection(host='www.wowdeals.me', port=443): Failed to resolve 'www.wowdeals.me' ([Errno 11001] getaddrinfo failed)"))
+2026-01-29 17:16:22 - app.services.store_discovery - INFO - Found 0 potential new stores from WoWDeals
+2026-01-29 17:16:23 - app.services.d4d_service - ERROR - Error getting Sharjah/Ajman offers from D4D: HTTPSConnectionPool(host='d4donline.com', port=443): Max retries exceeded with url: /en/uae/sharjah-ajman/offers (Caused by NameResolutionError("HTTPSConnection(host='d4donline.com', port=443): Failed to resolve 'd4donline.com' ([Errno 11001] getaddrinfo failed)"))
+2026-01-29 17:16:23 - app.services.d4d_service - ERROR - Error getting Sharjah/Ajman offers from D4D: HTTPSConnectionPool(host='d4donline.com', port=443): Max retries exceeded with url: /en/uae/sharjah-ajman/offers (Caused by NameResolutionError("HTTPSConnection(host='d4donline.com', port=443): Failed to resolve 'd4donline.com' ([Errno 11001] getaddrinfo failed)"))
+2026-01-29 17:16:23 - app.services.store_discovery - INFO - Found 0 potential new stores from D4D
+2026-01-29 17:16:23 - app.services.clicoffer_service - ERROR - Error getting Sharjah/Ajman offers from ClicOffer: HTTPSConnectionPool(host='www.clicoffer.com', port=443): Max retries exceeded with url: /en/uae/sharjah-ajman/offers (Caused by NameResolutionError("HTTPSConnection(host='www.clicoffer.com', port=443): Failed to resolve 'www.clicoffer.com' ([Errno 11001] getaddrinfo failed)"))
+2026-01-29 17:16:23 - app.services.clicoffer_service - ERROR - Error getting Sharjah/Ajman offers from ClicOffer: HTTPSConnectionPool(host='www.clicoffer.com', port=443): Max retries exceeded with url: /en/uae/sharjah-ajman/offers (Caused by NameResolutionError("HTTPSConnection(host='www.clicoffer.com', port=443): Failed to resolve 'www.clicoffer.com' ([Errno 11001] getaddrinfo failed)"))
+2026-01-29 17:16:23 - app.services.store_discovery - INFO - Found 0 potential new stores from ClicOffer
+2026-01-29 17:16:23 - app.services.two_gis_service - ERROR - Error getting Sharjah groceries from 2GIS: HTTPSConnectionPool(host='2gis.ae', port=443): Max retries exceeded with url: /sharjah/search/Groceries%20in%20sharjah (Caused by NameResolutionError("HTTPSConnection(host='2gis.ae', port=443): Failed to resolve '2gis.ae' ([Errno 11001] getaddrinfo failed)"))
+2026-01-29 17:16:23 - app.services.store_discovery - INFO - Found 0 potential new stores from 2GIS
+2026-01-29 17:16:23 - app.services.store_discovery - INFO - Discovered 0 new stores from all sources
+2026-01-29 17:16:53 - app.services.mapping_service - INFO - Store map created successfully: data/store_locations_openstreetmap.html
+2026-01-29 17:17:22 - app.gui.pyqt_main_window - INFO - Application closed successfully
+2026-01-29 17:19:23 - app.services.price_collector - INFO - Collecting prices for 'apples' from carrefour
+2026-01-29 17:19:23 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:19:30 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:19:30 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:19:30 - WDM - INFO - There is no [win64] chromedriver "144.0.7559.109" for browser google-chrome "144.0.7559" in cache
+2026-01-29 17:19:30 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:19:31 - WDM - INFO - WebDriver version 144.0.7559.109 selected
+2026-01-29 17:19:31 - WDM - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/144.0.7559.109/win32/chromedriver-win32.zip
+2026-01-29 17:19:31 - WDM - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/144.0.7559.109/win32/chromedriver-win32.zip
+2026-01-29 17:19:31 - WDM - INFO - Driver downloading response is 200
+2026-01-29 17:19:32 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:19:32 - WDM - INFO - Driver has been saved in cache [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109]
+2026-01-29 17:19:43 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:19:43 - app.services.price_collector - INFO - Collecting prices for 'apples' from nesto
+2026-01-29 17:19:45 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:19:57 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:19:57 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:19:58 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:20:32 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:20:32 - app.services.price_collector - INFO - Collecting prices for 'apples' from gala
+2026-01-29 17:20:36 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:21:15 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:21:15 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:21:16 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:21:22 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:21:22 - app.services.price_collector - INFO - Collecting prices for 'apples' from lulu
+2026-01-29 17:21:22 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:21:29 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:21:30 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:21:30 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:21:55 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:21:55 - app.services.price_collector - INFO - Collecting prices for 'apples' from noon
+2026-01-29 17:24:16 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:24:16 - app.services.price_collector - INFO - Collecting prices for 'bananas' from carrefour
+2026-01-29 17:24:18 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:24:18 - app.services.price_collector - INFO - Collecting prices for 'bananas' from nesto
+2026-01-29 17:24:49 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:24:49 - app.services.price_collector - INFO - Collecting prices for 'bananas' from gala
+2026-01-29 17:24:52 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:24:52 - app.services.price_collector - INFO - Collecting prices for 'bananas' from lulu
+2026-01-29 17:25:03 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:25:03 - app.services.price_collector - INFO - Collecting prices for 'bananas' from noon
+2026-01-29 17:27:04 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:27:04 - app.services.price_collector - INFO - Collecting prices for 'oranges' from carrefour
+2026-01-29 17:27:07 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:27:07 - app.services.price_collector - INFO - Collecting prices for 'oranges' from nesto
+2026-01-29 17:27:49 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:27:49 - app.services.price_collector - INFO - Collecting prices for 'oranges' from gala
+2026-01-29 17:27:53 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:27:53 - app.services.price_collector - INFO - Collecting prices for 'oranges' from lulu
+2026-01-29 17:28:03 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:28:03 - app.services.price_collector - INFO - Collecting prices for 'oranges' from noon
+2026-01-29 17:40:10 - app.services.price_collector - INFO - Collecting prices for 'milk' from carrefour
+2026-01-29 17:40:10 - app.services.price_collector - INFO - Collecting prices for 'milk' from carrefour
+2026-01-29 17:40:10 - app.services.price_collector - INFO - Collecting prices for 'uht milk' from carrefour
+2026-01-29 17:40:10 - app.services.price_collector - INFO - Collecting prices for 'eggs' from carrefour
+2026-01-29 17:40:10 - app.services.price_collector - INFO - Collecting prices for 'eggs' from carrefour
+2026-01-29 17:40:10 - app.services.price_collector - INFO - Collecting prices for 'whole chicken' from carrefour
+2026-01-29 17:40:10 - app.services.price_collector - INFO - Collecting prices for 'chicken breast' from carrefour
+2026-01-29 17:40:10 - app.services.price_collector - INFO - Collecting prices for 'frozen chicken' from carrefour
+2026-01-29 17:40:10 - app.services.price_collector - INFO - Collecting prices for 'beef mince' from carrefour
+2026-01-29 17:40:10 - app.services.price_collector - INFO - Collecting prices for 'apple' from carrefour
+2026-01-29 17:40:10 - app.services.price_collector - INFO - Collecting prices for 'banana' from carrefour
+2026-01-29 17:40:10 - app.services.price_collector - INFO - Collecting prices for 'orange' from carrefour
+2026-01-29 17:40:10 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:40:10 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:40:10 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:40:10 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:40:10 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:40:10 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:40:10 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:40:10 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:40:10 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:40:10 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:40:10 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:40:10 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:40:38 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:40:38 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:40:38 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:40:38 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:40:39 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:40:39 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:40:39 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:40:39 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:40:39 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:40:41 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:40:41 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:40:41 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:41:23 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:41:23 - app.services.price_collector - INFO - Collecting prices for 'chicken breast' from nesto
+2026-01-29 17:41:30 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:41:30 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:41:30 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:41:32 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:41:32 - app.services.price_collector - INFO - Collecting prices for 'eggs' from nesto
+2026-01-29 17:41:34 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:41:34 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:41:34 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:41:34 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:41:34 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:41:35 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:41:35 - app.services.price_collector - INFO - Collecting prices for 'milk' from nesto
+2026-01-29 17:41:35 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:41:35 - app.services.price_collector - INFO - Collecting prices for 'frozen chicken' from nesto
+2026-01-29 17:41:46 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:41:46 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:41:53 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:41:53 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:41:53 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:41:54 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:41:54 - app.services.price_collector - INFO - Collecting prices for 'banana' from nesto
+2026-01-29 17:41:54 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:41:54 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:41:54 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:41:59 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:41:59 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:42:00 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:42:19 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:42:19 - app.services.price_collector - INFO - Collecting prices for 'chicken breast' from gala
+2026-01-29 17:42:20 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:42:27 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:42:27 - app.services.price_collector - INFO - Collecting prices for 'eggs' from gala
+2026-01-29 17:42:28 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:42:28 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:42:28 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:42:28 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:42:33 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:42:33 - app.services.price_collector - INFO - Collecting prices for 'milk' from gala
+2026-01-29 17:42:35 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:42:43 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:42:43 - app.services.price_collector - INFO - Collecting prices for 'chicken breast' from lulu
+2026-01-29 17:42:43 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:43:05 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:43:05 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:43:05 - app.services.price_collector - INFO - Collecting prices for 'banana' from gala
+2026-01-29 17:43:19 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:43:19 - app.services.price_collector - INFO - Collecting prices for 'banana' from lulu
+2026-01-29 17:43:19 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:43:24 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:43:24 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:43:25 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:43:27 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:43:27 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:43:27 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:43:33 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:43:33 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:43:33 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:43:34 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:43:35 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:43:35 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:43:36 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:43:37 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:43:37 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:43:37 - app.services.price_collector - INFO - Collecting prices for 'eggs' from lulu
+2026-01-29 17:43:37 - app.services.price_collector - INFO - Collecting prices for 'milk' from lulu
+2026-01-29 17:43:37 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:43:37 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 17:43:52 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:43:56 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:43:56 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:43:56 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:43:56 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:43:56 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:43:56 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:43:58 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:44:01 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:44:03 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:44:03 - app.services.price_collector - INFO - Collecting prices for 'chicken breast' from noon
+2026-01-29 17:44:12 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:44:12 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:44:14 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:44:14 - app.services.price_collector - INFO - Collecting prices for 'banana' from noon
+2026-01-29 17:44:14 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:44:17 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:44:19 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:44:21 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:44:21 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:44:21 - app.services.price_collector - INFO - Collecting prices for 'eggs' from noon
+2026-01-29 17:44:21 - app.services.price_collector - INFO - Collecting prices for 'milk' from noon
+2026-01-29 17:46:18 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:46:18 - app.services.price_collector - INFO - Collecting prices for 'dates' from carrefour
+2026-01-29 17:46:19 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:46:19 - app.services.price_collector - INFO - Collecting prices for 'tomato' from carrefour
+2026-01-29 17:46:26 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:46:26 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:46:26 - app.services.price_collector - INFO - Collecting prices for 'potato' from carrefour
+2026-01-29 17:46:26 - app.services.price_collector - INFO - Collecting prices for 'onion' from carrefour
+2026-01-29 17:46:39 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:46:39 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:46:40 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:46:41 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:46:41 - app.services.price_collector - INFO - Collecting prices for 'tomato' from nesto
+2026-01-29 17:46:42 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:46:42 - app.services.price_collector - INFO - Collecting prices for 'potato' from nesto
+2026-01-29 17:46:42 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:46:42 - app.services.price_collector - INFO - Collecting prices for 'onion' from nesto
+2026-01-29 17:46:45 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:46:45 - app.services.price_collector - INFO - Collecting prices for 'tomato' from gala
+2026-01-29 17:46:48 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:46:48 - app.services.price_collector - INFO - Collecting prices for 'tomato' from lulu
+2026-01-29 17:46:48 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:46:48 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:46:49 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:46:49 - app.services.price_collector - INFO - Collecting prices for 'onion' from gala
+2026-01-29 17:46:49 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:46:49 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:46:54 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:46:54 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:46:54 - app.services.price_collector - INFO - Collecting prices for 'potato' from gala
+2026-01-29 17:46:55 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:46:55 - app.services.price_collector - INFO - Collecting prices for 'onion' from lulu
+2026-01-29 17:46:59 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:47:00 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:47:00 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:47:00 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:47:00 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:47:00 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:47:00 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:47:01 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:47:01 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:47:01 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:47:01 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:47:01 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:47:01 - app.services.price_collector - INFO - Collecting prices for 'potato' from lulu
+2026-01-29 17:47:02 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:47:02 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:47:02 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:47:02 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:47:02 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:47:02 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:47:02 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:47:02 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:47:03 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:47:03 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:47:05 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:47:05 - app.services.price_collector - INFO - Collecting prices for 'tomato' from noon
+2026-01-29 17:47:06 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:47:09 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:47:09 - app.services.price_collector - INFO - Collecting prices for 'beef mince' from nesto
+2026-01-29 17:47:09 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:47:11 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:47:11 - app.services.price_collector - INFO - Collecting prices for 'onion' from noon
+2026-01-29 17:47:14 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:47:15 - app.services.price_collector - INFO - Collecting prices for 'potato' from noon
+2026-01-29 17:47:16 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:47:16 - app.services.price_collector - INFO - Collecting prices for 'beef mince' from gala
+2026-01-29 17:47:22 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:47:22 - app.services.price_collector - INFO - Collecting prices for 'beef mince' from lulu
+2026-01-29 17:47:32 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:47:32 - app.services.price_collector - INFO - Collecting prices for 'beef mince' from noon
+2026-01-29 17:47:42 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:47:42 - app.services.price_collector - INFO - Collecting prices for 'apple' from nesto
+2026-01-29 17:47:52 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:47:52 - app.services.price_collector - INFO - Collecting prices for 'eggs' from nesto
+2026-01-29 17:47:53 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:47:53 - app.services.price_collector - INFO - Collecting prices for 'orange' from nesto
+2026-01-29 17:47:56 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:47:57 - app.services.price_collector - INFO - Collecting prices for 'apple' from gala
+2026-01-29 17:48:04 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:48:04 - app.services.price_collector - INFO - Collecting prices for 'apple' from lulu
+2026-01-29 17:48:05 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:48:06 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:48:06 - app.services.price_collector - INFO - Collecting prices for 'eggs' from gala
+2026-01-29 17:48:08 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:48:09 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:48:10 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:48:11 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:48:11 - app.services.price_collector - INFO - Collecting prices for 'uht milk' from nesto
+2026-01-29 17:48:11 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 17:48:11 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:48:11 - app.services.price_collector - INFO - Collecting prices for 'milk' from nesto
+2026-01-29 17:48:11 - WDM - INFO - Driver [C:\Users\T\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 17:48:12 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:48:12 - app.services.price_collector - INFO - Collecting prices for 'eggs' from lulu
+2026-01-29 17:48:12 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:48:14 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:48:14 - app.services.price_collector - INFO - Collecting prices for 'apple' from noon
+2026-01-29 17:48:18 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:48:18 - app.services.price_collector - INFO - Collecting prices for 'orange' from gala
+2026-01-29 17:48:19 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:48:21 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:48:21 - app.services.price_collector - INFO - Collecting prices for 'whole chicken' from nesto
+2026-01-29 17:48:22 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:48:22 - app.services.price_collector - INFO - Collecting prices for 'eggs' from noon
+2026-01-29 17:48:24 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:48:24 - app.services.price_collector - INFO - Collecting prices for 'orange' from lulu
+2026-01-29 17:48:33 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:48:33 - app.services.price_collector - INFO - Collecting prices for 'orange' from noon
+2026-01-29 17:48:34 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:48:34 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:48:34 - app.services.price_collector - INFO - Collecting prices for 'uht milk' from gala
+2026-01-29 17:48:35 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:48:35 - app.services.price_collector - INFO - Collecting prices for 'dates' from nesto
+2026-01-29 17:48:40 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:48:40 - app.services.price_collector - INFO - Collecting prices for 'uht milk' from lulu
+2026-01-29 17:48:47 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:48:47 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:48:47 - app.services.price_collector - INFO - Collecting prices for 'frozen chicken' from gala
+2026-01-29 17:48:47 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:48:47 - app.services.price_collector - INFO - Collecting prices for 'milk' from gala
+2026-01-29 17:48:48 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:48:48 - app.services.price_collector - INFO - Collecting prices for 'uht milk' from noon
+2026-01-29 17:48:55 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:48:57 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:48:57 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:48:57 - app.services.price_collector - INFO - Collecting prices for 'whole chicken' from gala
+2026-01-29 17:48:57 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:48:57 - app.services.price_collector - INFO - Collecting prices for 'frozen chicken' from lulu
+2026-01-29 17:48:57 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:48:57 - app.services.price_collector - INFO - Collecting prices for 'milk' from lulu
+2026-01-29 17:48:59 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:49:01 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:49:04 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:49:05 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:49:05 - app.services.price_collector - INFO - Collecting prices for 'whole chicken' from lulu
+2026-01-29 17:49:06 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:49:06 - app.services.price_collector - INFO - Collecting prices for 'carrot' from carrefour
+2026-01-29 17:49:07 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:49:07 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:49:07 - app.services.price_collector - INFO - Collecting prices for 'dates' from gala
+2026-01-29 17:49:07 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:49:09 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:49:09 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:49:09 - app.services.price_collector - INFO - Collecting prices for 'frozen chicken' from noon
+2026-01-29 17:49:09 - app.services.price_collector - INFO - Collecting prices for 'milk' from noon
+2026-01-29 17:49:12 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:49:12 - app.services.price_collector - INFO - Collecting prices for 'dates' from lulu
+2026-01-29 17:49:14 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:49:14 - app.services.price_collector - INFO - Collecting prices for 'whole chicken' from noon
+2026-01-29 17:49:18 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:49:18 - app.services.price_collector - INFO - Collecting prices for 'carrot' from nesto
+2026-01-29 17:49:21 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:49:21 - app.services.price_collector - INFO - Collecting prices for 'dates' from noon
+2026-01-29 17:49:22 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:49:22 - app.services.price_collector - INFO - Collecting prices for 'basmati rice' from carrefour
+2026-01-29 17:49:22 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:49:22 - app.services.price_collector - INFO - Collecting prices for 'wheat flour' from carrefour
+2026-01-29 17:49:23 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:49:23 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:49:23 - app.services.price_collector - INFO - Collecting prices for 'carrot' from gala
+2026-01-29 17:49:25 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:49:27 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:49:27 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:49:27 - app.services.price_collector - INFO - Collecting prices for 'basmati rice' from nesto
+2026-01-29 17:49:27 - app.services.price_collector - INFO - Collecting prices for 'wheat flour' from nesto
+2026-01-29 17:49:29 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:49:29 - app.services.price_collector - INFO - Collecting prices for 'carrot' from lulu
+2026-01-29 17:49:33 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:49:33 - app.services.price_collector - INFO - Collecting prices for 'sugar' from carrefour
+2026-01-29 17:49:37 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:49:37 - app.services.price_collector - INFO - Collecting prices for 'sugar' from nesto
+2026-01-29 17:49:38 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:49:38 - app.services.price_collector - INFO - Collecting prices for 'carrot' from noon
+2026-01-29 17:49:38 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:49:38 - app.services.price_collector - INFO - Collecting prices for 'basmati rice' from gala
+2026-01-29 17:49:44 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:49:44 - app.services.price_collector - INFO - Collecting prices for 'basmati rice' from lulu
+2026-01-29 17:49:50 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:49:50 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:49:50 - app.services.price_collector - INFO - Collecting prices for 'wheat flour' from gala
+2026-01-29 17:49:55 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:49:55 - app.services.price_collector - INFO - Collecting prices for 'basmati rice' from noon
+2026-01-29 17:49:55 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:49:55 - app.services.price_collector - INFO - Collecting prices for 'wheat flour' from lulu
+2026-01-29 17:50:02 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:50:02 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:50:02 - app.services.price_collector - INFO - Collecting prices for 'sugar' from gala
+2026-01-29 17:50:06 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:50:06 - app.services.price_collector - INFO - Collecting prices for 'wheat flour' from noon
+2026-01-29 17:50:07 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:50:07 - app.services.price_collector - INFO - Collecting prices for 'sugar' from lulu
+2026-01-29 17:50:15 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:50:15 - app.services.price_collector - INFO - Collecting prices for 'salt' from carrefour
+2026-01-29 17:50:17 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:50:17 - app.services.price_collector - INFO - Collecting prices for 'salt' from nesto
+2026-01-29 17:50:18 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:50:18 - app.services.price_collector - INFO - Collecting prices for 'sugar' from noon
+2026-01-29 17:50:22 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:50:22 - app.services.price_collector - INFO - Collecting prices for 'sunflower oil' from carrefour
+2026-01-29 17:50:22 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:50:22 - app.services.price_collector - INFO - Collecting prices for 'salt' from gala
+2026-01-29 17:50:26 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:50:26 - app.services.price_collector - INFO - Collecting prices for 'sunflower oil' from nesto
+2026-01-29 17:50:28 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:50:28 - app.services.price_collector - INFO - Collecting prices for 'salt' from lulu
+2026-01-29 17:50:32 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:50:32 - app.services.price_collector - INFO - Collecting prices for 'sunflower oil' from gala
+2026-01-29 17:50:34 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:50:34 - app.services.price_collector - INFO - Collecting prices for 'vegetable oil' from carrefour
+2026-01-29 17:50:37 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:50:37 - app.services.price_collector - INFO - Collecting prices for 'salt' from noon
+2026-01-29 17:50:38 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:50:38 - app.services.price_collector - INFO - Collecting prices for 'sunflower oil' from lulu
+2026-01-29 17:50:39 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:50:39 - app.services.price_collector - INFO - Collecting prices for 'vegetable oil' from nesto
+2026-01-29 17:50:46 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:50:46 - app.services.price_collector - INFO - Collecting prices for 'vegetable oil' from gala
+2026-01-29 17:50:49 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:50:49 - app.services.price_collector - INFO - Collecting prices for 'olive oil' from carrefour
+2026-01-29 17:50:49 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:50:49 - app.services.price_collector - INFO - Collecting prices for 'sunflower oil' from noon
+2026-01-29 17:50:51 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:50:51 - app.services.price_collector - INFO - Collecting prices for 'vegetable oil' from lulu
+2026-01-29 17:50:53 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:50:53 - app.services.price_collector - INFO - Collecting prices for 'olive oil' from nesto
+2026-01-29 17:51:00 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:51:00 - app.services.price_collector - INFO - Collecting prices for 'olive oil' from gala
+2026-01-29 17:51:03 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:51:03 - app.services.price_collector - INFO - Collecting prices for 'vegetable oil' from noon
+2026-01-29 17:51:06 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:51:06 - app.services.price_collector - INFO - Collecting prices for 'olive oil' from lulu
+2026-01-29 17:51:09 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:51:09 - app.services.price_collector - INFO - Collecting prices for 'bananas' from carrefour
+2026-01-29 17:51:09 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:51:09 - app.services.price_collector - INFO - Collecting prices for 'boneless chicken' from carrefour
+2026-01-29 17:51:10 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:51:12 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:51:12 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:51:12 - app.services.price_collector - INFO - Collecting prices for 'boneless chicken' from nesto
+2026-01-29 17:51:12 - app.services.price_collector - INFO - Collecting prices for 'bananas' from nesto
+2026-01-29 17:51:15 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:51:15 - app.services.price_collector - INFO - Collecting prices for 'full cream' from carrefour
+2026-01-29 17:51:17 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:51:17 - app.services.price_collector - INFO - Collecting prices for 'olive oil' from noon
+2026-01-29 17:51:17 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:51:17 - app.services.price_collector - INFO - Collecting prices for 'full cream' from nesto
+2026-01-29 17:51:22 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:51:22 - app.services.price_collector - INFO - Collecting prices for 'brown eggs' from carrefour
+2026-01-29 17:51:24 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:51:24 - app.services.price_collector - INFO - Collecting prices for 'brown eggs' from nesto
+2026-01-29 17:51:30 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:51:30 - app.services.price_collector - INFO - Collecting prices for 'boneless chicken' from gala
+2026-01-29 17:51:36 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:51:36 - app.services.price_collector - INFO - Collecting prices for 'boneless chicken' from lulu
+2026-01-29 17:51:38 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:51:38 - app.services.price_collector - INFO - Collecting prices for 'tomatoes' from carrefour
+2026-01-29 17:51:43 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:51:43 - app.services.price_collector - INFO - Collecting prices for 'tomatoes' from nesto
+2026-01-29 17:51:45 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:51:45 - app.services.price_collector - INFO - Collecting prices for 'boneless chicken' from noon
+2026-01-29 17:51:46 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:51:46 - app.services.price_collector - INFO - Collecting prices for 'bananas' from gala
+2026-01-29 17:51:52 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:51:52 - app.services.price_collector - INFO - Collecting prices for 'bananas' from lulu
+2026-01-29 17:51:56 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:51:56 - app.services.price_collector - INFO - Collecting prices for 'onions' from carrefour
+2026-01-29 17:52:00 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:52:00 - app.services.price_collector - INFO - Collecting prices for 'onions' from nesto
+2026-01-29 17:52:03 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:52:03 - app.services.price_collector - INFO - Collecting prices for 'full cream' from gala
+2026-01-29 17:52:03 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:52:03 - app.services.price_collector - INFO - Collecting prices for 'bananas' from noon
+2026-01-29 17:52:07 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:52:07 - app.services.price_collector - INFO - Collecting prices for 'potatoes' from carrefour
+2026-01-29 17:52:08 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:52:08 - app.services.price_collector - INFO - Collecting prices for 'full cream' from lulu
+2026-01-29 17:52:11 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:52:11 - app.services.price_collector - INFO - Collecting prices for 'potatoes' from nesto
+2026-01-29 17:52:17 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:52:17 - app.services.price_collector - INFO - Collecting prices for 'full cream' from noon
+2026-01-29 17:52:19 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:52:19 - app.services.price_collector - INFO - Collecting prices for 'ground beef' from carrefour
+2026-01-29 17:52:21 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:52:21 - app.services.price_collector - INFO - Collecting prices for 'brown eggs' from gala
+2026-01-29 17:52:21 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:52:21 - app.services.price_collector - INFO - Collecting prices for 'ground beef' from nesto
+2026-01-29 17:52:25 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:52:25 - app.services.price_collector - INFO - Collecting prices for 'tomatoes' from gala
+2026-01-29 17:52:26 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:52:26 - app.services.price_collector - INFO - Collecting prices for 'brown eggs' from lulu
+2026-01-29 17:52:30 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:52:30 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:52:30 - app.services.price_collector - INFO - Collecting prices for 'onions' from gala
+2026-01-29 17:52:31 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:52:31 - app.services.price_collector - INFO - Collecting prices for 'tomatoes' from lulu
+2026-01-29 17:52:35 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:52:35 - app.services.price_collector - INFO - Collecting prices for 'brown eggs' from noon
+2026-01-29 17:52:35 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:52:35 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:52:35 - app.services.price_collector - INFO - Collecting prices for 'potatoes' from gala
+2026-01-29 17:52:36 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:52:36 - app.services.price_collector - INFO - Collecting prices for 'onions' from lulu
+2026-01-29 17:52:37 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:52:37 - app.services.price_collector - INFO - Collecting prices for 'apples' from carrefour
+2026-01-29 17:52:40 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:52:40 - app.services.price_collector - INFO - Collecting prices for 'apples' from nesto
+2026-01-29 17:52:41 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:52:41 - app.services.price_collector - INFO - Collecting prices for 'potatoes' from lulu
+2026-01-29 17:52:42 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:52:42 - app.services.price_collector - INFO - Collecting prices for 'tomatoes' from noon
+2026-01-29 17:52:47 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:52:47 - app.services.price_collector - INFO - Collecting prices for 'onions' from noon
+2026-01-29 17:52:50 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:52:50 - app.services.price_collector - INFO - Collecting prices for 'white eggs' from carrefour
+2026-01-29 17:52:52 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:52:52 - app.services.price_collector - INFO - Collecting prices for 'white eggs' from nesto
+2026-01-29 17:52:52 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:52:52 - app.services.price_collector - INFO - Collecting prices for 'potatoes' from noon
+2026-01-29 17:52:52 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:52:52 - app.services.price_collector - INFO - Collecting prices for 'ground beef' from gala
+2026-01-29 17:52:58 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:52:58 - app.services.price_collector - INFO - Collecting prices for 'ground beef' from lulu
+2026-01-29 17:53:03 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:53:03 - app.services.price_collector - INFO - Collecting prices for 'oranges' from carrefour
+2026-01-29 17:53:05 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:53:05 - app.services.price_collector - INFO - Collecting prices for 'oranges' from nesto
+2026-01-29 17:53:07 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:53:07 - app.services.price_collector - INFO - Collecting prices for 'ground beef' from noon
+2026-01-29 17:53:07 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:53:07 - app.services.price_collector - INFO - Collecting prices for 'apples' from gala
+2026-01-29 17:53:13 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:53:13 - app.services.price_collector - INFO - Collecting prices for 'apples' from lulu
+2026-01-29 17:53:17 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:53:17 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:53:17 - app.services.price_collector - INFO - Collecting prices for 'white eggs' from gala
+2026-01-29 17:53:17 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:53:17 - app.services.price_collector - INFO - Collecting prices for 'long life milk' from carrefour
+2026-01-29 17:53:22 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:53:22 - app.services.price_collector - INFO - Collecting prices for 'long life milk' from nesto
+2026-01-29 17:53:23 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:53:23 - app.services.price_collector - INFO - Collecting prices for 'white eggs' from lulu
+2026-01-29 17:53:24 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:53:24 - app.services.price_collector - INFO - Collecting prices for 'apples' from noon
+2026-01-29 17:53:31 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:53:31 - app.services.price_collector - INFO - Collecting prices for 'white eggs' from noon
+2026-01-29 17:53:35 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:53:35 - app.services.price_collector - INFO - Collecting prices for 'oranges' from gala
+2026-01-29 17:53:40 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:53:40 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:53:40 - app.services.price_collector - INFO - Collecting prices for 'long life milk' from gala
+2026-01-29 17:53:41 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:53:41 - app.services.price_collector - INFO - Collecting prices for 'oranges' from lulu
+2026-01-29 17:53:45 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:53:45 - app.services.price_collector - INFO - Collecting prices for 'whole frozen chicken' from carrefour
+2026-01-29 17:53:45 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:53:45 - app.services.price_collector - INFO - Collecting prices for 'long life milk' from lulu
+2026-01-29 17:53:47 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:53:47 - app.services.price_collector - INFO - Collecting prices for 'whole frozen chicken' from nesto
+2026-01-29 17:53:50 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:53:50 - app.services.price_collector - INFO - Collecting prices for 'oranges' from noon
+2026-01-29 17:53:54 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:53:54 - app.services.price_collector - INFO - Collecting prices for 'long life milk' from noon
+2026-01-29 17:54:03 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:54:03 - app.services.price_collector - INFO - Collecting prices for 'whole frozen chicken' from gala
+2026-01-29 17:54:03 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:54:03 - app.services.price_collector - INFO - Collecting prices for 'low fat' from carrefour
+2026-01-29 17:54:06 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:54:06 - app.services.price_collector - INFO - Collecting prices for 'low fat' from nesto
+2026-01-29 17:54:15 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:54:15 - app.services.price_collector - INFO - Collecting prices for 'whole frozen chicken' from lulu
+2026-01-29 17:54:18 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:54:18 - app.services.price_collector - INFO - Collecting prices for 'fresh chicken' from carrefour
+2026-01-29 17:54:20 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:54:20 - app.services.price_collector - INFO - Collecting prices for 'fresh chicken' from nesto
+2026-01-29 17:54:21 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:54:21 - app.services.price_collector - INFO - Collecting prices for 'low fat' from gala
+2026-01-29 17:54:24 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:54:24 - app.services.price_collector - INFO - Collecting prices for 'whole frozen chicken' from noon
+2026-01-29 17:54:25 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:54:26 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:54:26 - app.services.price_collector - INFO - Collecting prices for 'fresh chicken' from gala
+2026-01-29 17:54:27 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:54:27 - app.services.price_collector - INFO - Collecting prices for 'low fat' from lulu
+2026-01-29 17:54:31 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:54:31 - app.services.price_collector - INFO - Collecting prices for 'fresh chicken' from lulu
+2026-01-29 17:54:32 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:54:34 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:54:35 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:54:35 - app.services.price_collector - INFO - Collecting prices for 'ajwa' from carrefour
+2026-01-29 17:54:36 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:54:36 - app.services.price_collector - INFO - Collecting prices for 'low fat' from noon
+2026-01-29 17:54:38 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:54:38 - app.services.price_collector - INFO - Collecting prices for 'ajwa' from nesto
+2026-01-29 17:54:40 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:54:40 - app.services.price_collector - INFO - Collecting prices for 'fresh chicken' from noon
+2026-01-29 17:54:43 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:54:43 - app.services.price_collector - INFO - Collecting prices for 'carrots' from carrefour
+2026-01-29 17:54:45 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:54:45 - app.services.price_collector - INFO - Collecting prices for 'carrots' from nesto
+2026-01-29 17:54:47 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:54:47 - app.services.price_collector - INFO - Collecting prices for 'rice' from carrefour
+2026-01-29 17:54:52 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:54:52 - app.services.price_collector - INFO - Collecting prices for 'rice' from nesto
+2026-01-29 17:54:52 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:54:52 - app.services.price_collector - INFO - Collecting prices for 'atta' from carrefour
+2026-01-29 17:54:54 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:54:54 - app.services.price_collector - INFO - Collecting prices for 'atta' from nesto
+2026-01-29 17:54:55 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:54:55 - app.services.price_collector - INFO - Collecting prices for 'ajwa' from gala
+2026-01-29 17:55:01 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:55:01 - app.services.price_collector - INFO - Collecting prices for 'ajwa' from lulu
+2026-01-29 17:55:07 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:55:07 - app.services.price_collector - INFO - Collecting prices for 'white sugar' from carrefour
+2026-01-29 17:55:09 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:55:09 - app.services.price_collector - INFO - Collecting prices for 'ajwa' from noon
+2026-01-29 17:55:11 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:55:11 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:55:11 - app.services.price_collector - INFO - Collecting prices for 'carrots' from gala
+2026-01-29 17:55:11 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:55:11 - app.services.price_collector - INFO - Collecting prices for 'white sugar' from nesto
+2026-01-29 17:55:17 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:55:17 - app.services.price_collector - INFO - Collecting prices for 'carrots' from lulu
+2026-01-29 17:55:17 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:55:17 - app.services.price_collector - INFO - Collecting prices for 'rice' from gala
+2026-01-29 17:55:23 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:55:23 - app.services.price_collector - INFO - Collecting prices for 'rice' from lulu
+2026-01-29 17:55:24 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:55:24 - app.services.price_collector - INFO - Collecting prices for 'cooking oil' from carrefour
+2026-01-29 17:55:26 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:55:26 - app.services.price_collector - INFO - Collecting prices for 'carrots' from noon
+2026-01-29 17:55:29 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:55:29 - app.services.price_collector - INFO - Collecting prices for 'cooking oil' from nesto
+2026-01-29 17:55:32 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:55:32 - app.services.price_collector - INFO - Collecting prices for 'extra virgin' from carrefour
+2026-01-29 17:55:34 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:55:34 - app.services.price_collector - INFO - Collecting prices for 'rice' from noon
+2026-01-29 17:55:34 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:55:34 - app.services.price_collector - INFO - Collecting prices for 'extra virgin' from nesto
+2026-01-29 17:55:34 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:55:34 - app.services.price_collector - INFO - Collecting prices for 'atta' from gala
+2026-01-29 17:55:39 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:55:39 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:55:39 - app.services.price_collector - INFO - Collecting prices for 'white sugar' from gala
+2026-01-29 17:55:40 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:55:40 - app.services.price_collector - INFO - Collecting prices for 'atta' from lulu
+2026-01-29 17:55:44 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:55:44 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:55:44 - app.services.price_collector - INFO - Collecting prices for 'cooking oil' from gala
+2026-01-29 17:55:45 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:55:45 - app.services.price_collector - INFO - Collecting prices for 'white sugar' from lulu
+2026-01-29 17:55:49 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:55:49 - app.services.price_collector - INFO - Collecting prices for 'atta' from noon
+2026-01-29 17:55:50 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:55:50 - app.services.price_collector - INFO - Collecting prices for 'cooking oil' from lulu
+2026-01-29 17:55:51 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:55:51 - app.services.price_collector - INFO - Collecting prices for 'fresh milk' from carrefour
+2026-01-29 17:55:54 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:55:54 - app.services.price_collector - INFO - Collecting prices for '30 eggs' from carrefour
+2026-01-29 17:55:55 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:55:55 - app.services.price_collector - INFO - Collecting prices for 'fresh milk' from nesto
+2026-01-29 17:55:56 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:55:56 - app.services.price_collector - INFO - Collecting prices for 'white sugar' from noon
+2026-01-29 17:55:57 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:55:57 - app.services.price_collector - INFO - Collecting prices for '30 eggs' from nesto
+2026-01-29 17:55:57 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:55:57 - app.services.price_collector - INFO - Collecting prices for 'extra virgin' from gala
+2026-01-29 17:56:01 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:56:01 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:56:01 - app.services.price_collector - INFO - Collecting prices for 'fresh milk' from gala
+2026-01-29 17:56:01 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:56:01 - app.services.price_collector - INFO - Collecting prices for 'cooking oil' from noon
+2026-01-29 17:56:03 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:56:03 - app.services.price_collector - INFO - Collecting prices for 'extra virgin' from lulu
+2026-01-29 17:56:06 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-01-29 17:56:06 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:56:06 - app.services.price_collector - INFO - Collecting prices for '30 eggs' from gala
+2026-01-29 17:56:07 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:56:07 - app.services.price_collector - INFO - Collecting prices for 'fresh milk' from lulu
+2026-01-29 17:56:12 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:56:12 - app.services.price_collector - INFO - Collecting prices for 'extra virgin' from noon
+2026-01-29 17:56:12 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:56:12 - app.services.price_collector - INFO - Collecting prices for '30 eggs' from lulu
+2026-01-29 17:56:15 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:56:15 - app.services.price_collector - INFO - Collecting prices for 'fresh milk' from noon
+2026-01-29 17:56:21 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:56:21 - app.services.price_collector - INFO - Collecting prices for '30 eggs' from noon
+2026-01-29 17:56:24 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:56:37 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:56:37 - app.services.price_collector - INFO - Collecting prices for 'fresh milk' from carrefour
+2026-01-29 17:56:41 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:56:41 - app.services.price_collector - INFO - Collecting prices for 'fresh milk' from nesto
+2026-01-29 17:56:41 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:57:10 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:57:10 - app.services.price_collector - INFO - Collecting prices for 'khajoor' from carrefour
+2026-01-29 17:57:12 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:57:12 - app.services.price_collector - INFO - Collecting prices for 'fresh milk' from gala
+2026-01-29 17:57:12 - app.services.price_collector - INFO - Found 0 results from carrefour
+2026-01-29 17:57:12 - app.services.price_collector - INFO - Collecting prices for 'khajoor' from nesto
+2026-01-29 17:57:18 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:57:18 - app.services.price_collector - INFO - Collecting prices for 'fresh milk' from lulu
+2026-01-29 17:57:24 - app.services.price_collector - INFO - Found 0 results from nesto
+2026-01-29 17:57:24 - app.services.price_collector - INFO - Collecting prices for 'khajoor' from gala
+2026-01-29 17:57:26 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:57:26 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:57:26 - app.services.price_collector - INFO - Collecting prices for 'fresh milk' from noon
+2026-01-29 17:57:30 - app.services.price_collector - INFO - Found 0 results from gala
+2026-01-29 17:57:30 - app.services.price_collector - INFO - Collecting prices for 'khajoor' from lulu
+2026-01-29 17:57:35 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:57:38 - app.services.price_collector - INFO - Found 0 results from lulu
+2026-01-29 17:57:38 - app.services.price_collector - INFO - Collecting prices for 'khajoor' from noon
+2026-01-29 17:57:53 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:57:56 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:58:05 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:58:12 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:58:23 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:58:25 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:58:27 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: www.noon.com. Connection pool size: 10
+2026-01-29 17:59:27 - app.services.price_collector - INFO - Found 0 results from noon
+2026-01-29 17:59:43 - urllib3.connectionpool - WARNING - Connection pool is full, discarding connection: www.noon.com. Connection pool size: 10
+2026-01-29 17:59:43 - app.services.price_collector - INFO - Found 0 results from noon

@@ -1,0 +1,254 @@
+{
+  "dairy_and_eggs": {
+    "milk_full_1l": {
+      "item_id": "milk_full_1l",
+      "name": "Fresh Milk Full Cream",
+      "unit": "1 L",
+      "category": "dairy",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "milk_lowfat_1l": {
+      "item_id": "milk_lowfat_1l",
+      "name": "Fresh Milk Low Fat",
+      "unit": "1 L",
+      "category": "dairy",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "uht_milk_1l": {
+      "item_id": "uht_milk_1l",
+      "name": "UHT Long Life Milk",
+      "unit": "1 L",
+      "category": "dairy",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "eggs_white_30": {
+      "item_id": "eggs_white_30",
+      "name": "White Eggs",
+      "unit": "30 pcs",
+      "category": "eggs",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "eggs_brown_30": {
+      "item_id": "eggs_brown_30",
+      "name": "Brown Eggs",
+      "unit": "30 pcs",
+      "category": "eggs",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    }
+  },
+  "chicken_and_meat": {
+    "chicken_whole_1kg": {
+      "item_id": "chicken_whole_1kg",
+      "name": "Whole Chicken Fresh",
+      "unit": "1 kg",
+      "category": "chicken",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "chicken_breast_1kg": {
+      "item_id": "chicken_breast_1kg",
+      "name": "Chicken Breast",
+      "unit": "1 kg",
+      "category": "chicken",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "chicken_frozen_1kg": {
+      "item_id": "chicken_frozen_1kg",
+      "name": "Frozen Whole Chicken",
+      "unit": "1 kg",
+      "category": "chicken",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "beef_mince_1kg": {
+      "item_id": "beef_mince_1kg",
+      "name": "Beef Mince",
+      "unit": "1 kg",
+      "category": "meat",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    }
+  },
+  "fruits": {
+    "apples_1kg": {
+      "item_id": "apples_1kg",
+      "name": "Apples",
+      "unit": "1 kg",
+      "category": "fruit",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "bananas_1kg": {
+      "item_id": "bananas_1kg",
+      "name": "Bananas",
+      "unit": "1 kg",
+      "category": "fruit",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "oranges_1kg": {
+      "item_id": "oranges_1kg",
+      "name": "Oranges",
+      "unit": "1 kg",
+      "category": "fruit",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "dates_1kg": {
+      "item_id": "dates_1kg",
+      "name": "Dates",
+      "unit": "1 kg",
+      "category": "fruit",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    }
+  },
+  "vegetables": {
+    "tomatoes_1kg": {
+      "item_id": "tomatoes_1kg",
+      "name": "Tomatoes",
+      "unit": "1 kg",
+      "category": "vegetable",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "potatoes_2kg": {
+      "item_id": "potatoes_2kg",
+      "name": "Potatoes",
+      "unit": "2 kg",
+      "category": "vegetable",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "onions_2kg": {
+      "item_id": "onions_2kg",
+      "name": "Onions",
+      "unit": "2 kg",
+      "category": "vegetable",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "carrots_1kg": {
+      "item_id": "carrots_1kg",
+      "name": "Carrots",
+      "unit": "1 kg",
+      "category": "vegetable",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    }
+  },
+  "grains_and_staples": {
+    "basmati_rice_5kg": {
+      "item_id": "basmati_rice_5kg",
+      "name": "Basmati Rice",
+      "unit": "5 kg",
+      "category": "grain",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "wheat_flour_5kg": {
+      "item_id": "wheat_flour_5kg",
+      "name": "Wheat Flour",
+      "unit": "5 kg",
+      "category": "grain",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "sugar_2kg": {
+      "item_id": "sugar_2kg",
+      "name": "White Sugar",
+      "unit": "2 kg",
+      "category": "staple",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "salt_1kg": {
+      "item_id": "salt_1kg",
+      "name": "Salt",
+      "unit": "1 kg",
+      "category": "staple",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    }
+  },
+  "cooking_oils": {
+    "sunflower_oil_1_8l": {
+      "item_id": "sunflower_oil_1_8l",
+      "name": "Sunflower Oil",
+      "unit": "1.8 L",
+      "category": "oil",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "vegetable_oil_1_8l": {
+      "item_id": "vegetable_oil_1_8l",
+      "name": "Vegetable Oil",
+      "unit": "1.8 L",
+      "category": "oil",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    },
+    "olive_oil_1l": {
+      "item_id": "olive_oil_1l",
+      "name": "Olive Oil",
+      "unit": "1 L",
+      "category": "oil",
+      "success": false,
+      "cheapest": null,
+      "all_results": [],
+      "keyword_used": null
+    }
+  }
+}
